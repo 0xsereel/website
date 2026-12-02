@@ -153,9 +153,9 @@
         "name": "Dette privée",
         "line": "Prêts et créances accordés à des entreprises, émis sous forme de notes."
       },
-      "ventureCapital": {
-        "name": "Capital-risque",
-        "line": "Parts de fonds et de SPV dans des entreprises en amorçage et en croissance."
+      "tokenizedDeposits": {
+        "name": "Dépôts tokenisés",
+        "line": "Dépôts bancaires et soldes monétaires, émis sous forme de jetons remboursables."
       },
       "fixedIncome": {
         "name": "Revenu fixe",

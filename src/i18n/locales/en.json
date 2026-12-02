@@ -153,9 +153,9 @@
         "name": "Private credit",
         "line": "Loans and receivables to operating businesses, issued as notes."
       },
-      "ventureCapital": {
-        "name": "Venture capital",
-        "line": "Fund interests and SPV units in early and growth-stage companies."
+      "tokenizedDeposits": {
+        "name": "Tokenized deposits",
+        "line": "Bank deposits and money-market balances, issued as redeemable tokens."
       },
       "fixedIncome": {
         "name": "Fixed income",
