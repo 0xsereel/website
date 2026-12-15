@@ -156,6 +156,11 @@ body::before {
   max-width: 46ch;
 }
 
+.story-panel-body p + .settle-tiles,
+.story-panel-body p + .vertical-tiles {
+  margin-top: 28px;
+}
+
 .story-panel-body.is-check {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(300px, 380px);

@@ -15,6 +15,9 @@ import {
   Timer,
   FileCheck2,
   UserCheck,
+  FileLock2,
+  Fingerprint,
+  Users,
 } from "lucide-react";
 import { SEO, generateServiceSchema } from "../../components/SEO";
 import { useLang } from "../../i18n/LanguageProvider";
@@ -29,6 +32,12 @@ const PROCESS_STEPS = [
   { key: "issue", icon: FileSignature },
   { key: "list", icon: ListChecks },
   { key: "report", icon: BarChart3 },
+] as const;
+
+const SECURITY_ITEMS = [
+  { key: "encrypt", icon: FileLock2 },
+  { key: "sign", icon: Fingerprint },
+  { key: "approvals", icon: Users },
 ] as const;
 
 const ISSUER_BENEFITS = [
@@ -91,6 +100,26 @@ export const Issuers = () => {
             {t("issuers.hero.ctaSecondary")}
           </Link>
         </div>
+      </section>
+
+      <section className="section" id="security" aria-labelledby="security-heading">
+        <div className="sec-head">
+          <div>
+            <div className="mono eyebrow lit">[ {t("issuers.security.eyebrow")} ]</div>
+            <h2 id="security-heading">{t("issuers.security.heading")}</h2>
+          </div>
+        </div>
+        <ul className="benefit-grid">
+          {SECURITY_ITEMS.map(({ key, icon: Icon }) => (
+            <li key={key} className="benefit-tile">
+              <span className="benefit-icon">
+                <Icon size={22} strokeWidth={1.6} aria-hidden="true" />
+              </span>
+              <strong>{t(`issuers.security.items.${key}.title`)}</strong>
+              <small>{t(`issuers.security.items.${key}.body`)}</small>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="section" id="roles" aria-labelledby="roles-heading">

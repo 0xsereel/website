@@ -16,7 +16,7 @@ import { useLang } from "../../i18n/LanguageProvider";
 import { useMediaQuery, useViewport } from "../../hooks/useViewport";
 import { emitBrandReveal } from "../../utils/brandReveal";
 import { SereelMark } from "../Brand/SereelMark";
-import { CheckPanel, IssuePanel, SettlePanel } from "./StoryPanels";
+import { CheckPanel, EncryptPanel, IssuePanel } from "./StoryPanels";
 
 /*
  * Scroll map for the animated story (fractions of the section's scroll).
@@ -44,11 +44,11 @@ const HeroCopy = () => {
       <h1 id="home-hero-title">{t("home.hero.title")}</h1>
       <p className="hero-subhead">{t("home.hero.subhead")}</p>
       <div className="hero-actions">
-        <Link className="market-cta primary" to={localize("/listings")}>
-          {t("home.hero.viewListings")}
-        </Link>
-        <Link className="market-cta secondary" to={localize("/contact")}>
+        <Link className="market-cta primary" to={localize("/contact")}>
           {t("home.hero.talk")}
+        </Link>
+        <Link className="market-cta secondary" to={localize("/listings")}>
+          {t("home.hero.viewListings")}
         </Link>
       </div>
     </div>
@@ -174,13 +174,13 @@ const AnimatedStory = () => {
         </motion.div>
 
         <StoryPanel progress={progress} range={STAGES[0]}>
-          <IssuePanel />
+          <EncryptPanel />
         </StoryPanel>
         <StoryPanel progress={progress} range={STAGES[1]}>
           <CheckPanel />
         </StoryPanel>
         <StoryPanel progress={progress} range={STAGES[2]}>
-          <SettlePanel />
+          <IssuePanel />
         </StoryPanel>
       </div>
     </section>
@@ -194,9 +194,9 @@ const StaticStory = () => {
   }, []);
 
   const blocks = [
-    { key: "issue", rotation: 90, highlight: [1, 0, 0] as [number, number, number], panel: <IssuePanel /> },
+    { key: "encrypt", rotation: 90, highlight: [1, 0, 0] as [number, number, number], panel: <EncryptPanel /> },
     { key: "check", rotation: 210, highlight: [0, 1, 0] as [number, number, number], panel: <CheckPanel /> },
-    { key: "settle", rotation: 330, highlight: [0, 0, 1] as [number, number, number], panel: <SettlePanel /> },
+    { key: "issue", rotation: 330, highlight: [0, 0, 1] as [number, number, number], panel: <IssuePanel /> },
   ];
 
   return (

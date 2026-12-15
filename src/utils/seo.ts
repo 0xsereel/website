@@ -5,9 +5,12 @@ export const SITE_CONFIG = {
   url: 'https://www.sereel.com',
   // Keep these identical to the static tags in index.html — crawlers that do
   // not execute JS see index.html, JS-rendering crawlers see these.
-  defaultTitle: 'Sereel | Verifiable, real-economy issuance',
-  defaultDescription: 'Sereel is the attestation and distribution layer for tokenized securities, automating compliance, reporting and tax on fund units.',
+  defaultTitle: 'Sereel | Post-quantum security for fund managers',
+  defaultDescription: 'Sereel gives fund managers post-quantum encryption and hardware signing for investor data, approvals and NAVs, then tokenizes their funds on the same stack.',
   defaultKeywords: [
+    'post-quantum security',
+    'post-quantum encryption',
+    'hardware signer',
     'real-economy issuance',
     'verifiable NAV',
     'private credit notes',
