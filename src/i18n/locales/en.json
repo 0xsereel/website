@@ -48,11 +48,11 @@
   "home": {
     "seo": {
       "title": "Post-quantum security for fund managers",
-      "description": "Sereel gives fund managers post-quantum encryption and hardware signing for investor data, approvals and NAVs, then tokenizes their funds on the same stack."
+      "description": "Sereel gives fund managers post-quantum encryption and hardware signing for investor data and NAVs, then distributes their funds to a global allocator network."
     },
     "hero": {
       "title": "Post-quantum security for fund managers.",
-      "subhead": "Encrypt investor data, sign approvals and NAVs with post-quantum keys held on Sereel hardware, and tokenize your funds on the same stack. Allocators can check every signature.",
+      "subhead": "Encrypt investor data and sign approvals and NAVs with post-quantum keys held on Sereel hardware, then distribute your funds to our global allocator network.",
       "viewListings": "View listings",
       "talk": "Talk to us",
       "scroll": "Scroll"
@@ -83,10 +83,21 @@
         "body": "Your team, the trustee and the fund administrator sign on Sereel hardware, and balances come straight from the custodian. Allocators can check who signed what."
       },
       "issue": {
-        "eyebrow": "Tokenize",
-        "heading": "The same keys issue and run your tokenized funds:",
-        "body": "Units settle T+0 and move between eligible investors, within the fund's terms."
+        "eyebrow": "Distribute",
+        "heading": "Your hardware key opens your fund to our global allocator network:",
+        "body": "Qualified allocators worldwide see your signed NAV and can subscribe directly, with units settling T+0."
       }
+    },
+    "signer": {
+      "eyebrow": "The signer",
+      "heading": "Meet your hardware key.",
+      "body": "Every approver on your team gets a Sereel post-quantum signer. A touch on the fingerprint sensor approves a subscription, a redemption or a NAV.",
+      "points": [
+        "Post-quantum signatures, verified on-chain",
+        "Fingerprint approval, no passwords",
+        "Plugs in over USB-C and works with the Sereel app"
+      ],
+      "alt": "The Sereel post-quantum signer: a black rounded device with a green-ringed fingerprint sensor"
     },
     "benefits": {
       "heading": "What allocators get",
@@ -233,19 +244,19 @@
   },
   "issuers": {
     "seo": {
-      "title": "Secure and tokenize your fund",
-      "description": "Sereel gives fund managers post-quantum keys, encrypted investor data and tokenized issuance for private credit, fixed income and project finance funds."
+      "title": "Secure your fund, distribute globally",
+      "description": "Sereel gives fund managers post-quantum keys and encrypted investor data, then distributes their funds to a global network of qualified allocators."
     },
     "eyebrow": "For fund managers",
     "hero": {
-      "heading": "Secure your fund first, then tokenize it",
-      "lede": "Sereel encrypts your investor data, puts your team's approvals on post-quantum hardware keys, and issues your private credit, fixed income, project finance or tokenized deposit funds on the same stack. You keep the asset and the investor relationship. Allocators get numbers they can check.",
+      "heading": "Secure your fund, then distribute globally",
+      "lede": "Sereel encrypts your investor data, puts your team's approvals on post-quantum hardware keys, and distributes your private credit, fixed income, project finance or tokenized deposit funds to our global network of qualified allocators. You keep the asset and the investor relationship. Allocators get numbers they can check.",
       "ctaPrimary": "Start an issuance",
       "ctaSecondary": "How Sereel Verified works"
     },
     "security": {
       "eyebrow": "Security",
-      "heading": "What every fund gets, tokenized or not",
+      "heading": "What every fund gets from day one",
       "items": {
         "encrypt": {
           "title": "Post-quantum encryption",

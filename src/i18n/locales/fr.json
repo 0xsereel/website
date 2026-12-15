@@ -48,11 +48,11 @@
   "home": {
     "seo": {
       "title": "Sécurité post-quantique pour les gérants de fonds",
-      "description": "Sereel offre aux gérants de fonds le chiffrement post-quantique et la signature matérielle de leurs données et VNI, puis tokenise leurs fonds au même endroit."
+      "description": "Sereel offre aux gérants de fonds le chiffrement post-quantique et la signature matérielle de leurs données et VNI, puis distribue leurs fonds aux allocateurs."
     },
     "hero": {
       "title": "La sécurité post-quantique pour les gérants de fonds.",
-      "subhead": "Chiffrez les données de vos investisseurs, signez validations et VNI avec des clés post-quantiques conservées sur le matériel Sereel, et tokenisez vos fonds sur la même infrastructure. Les allocateurs peuvent vérifier chaque signature.",
+      "subhead": "Chiffrez les données de vos investisseurs et signez validations et VNI avec des clés post-quantiques conservées sur le matériel Sereel, puis distribuez vos fonds auprès de notre réseau mondial d'allocateurs.",
       "viewListings": "Voir les offres",
       "talk": "Nous contacter",
       "scroll": "Défiler"
@@ -83,10 +83,21 @@
         "body": "Votre équipe, le trustee et l'administrateur du fonds signent sur le matériel Sereel, et les soldes proviennent directement du dépositaire. Les allocateurs peuvent vérifier qui a signé quoi."
       },
       "issue": {
-        "eyebrow": "Tokeniser",
-        "heading": "Les mêmes clés émettent et gèrent vos fonds tokenisés :",
-        "body": "Les parts se règlent en T+0 et circulent entre investisseurs éligibles, dans le cadre des conditions du fonds."
+        "eyebrow": "Distribuer",
+        "heading": "Votre clé matérielle ouvre votre fonds à notre réseau mondial d'allocateurs :",
+        "body": "Des allocateurs qualifiés du monde entier voient votre VNI signée et peuvent souscrire directement, avec un règlement des parts en T+0."
       }
+    },
+    "signer": {
+      "eyebrow": "Le signataire",
+      "heading": "Découvrez votre clé matérielle.",
+      "body": "Chaque approbateur de votre équipe reçoit un signataire post-quantique Sereel. Une pression sur le capteur d'empreinte valide une souscription, un rachat ou une VNI.",
+      "points": [
+        "Signatures post-quantiques, vérifiées on-chain",
+        "Validation par empreinte digitale, sans mot de passe",
+        "Se branche en USB-C et fonctionne avec l'application Sereel"
+      ],
+      "alt": "Le signataire post-quantique Sereel : un boîtier noir arrondi avec un capteur d'empreinte cerclé de vert"
     },
     "benefits": {
       "heading": "Ce que reçoivent les allocateurs",
@@ -233,19 +244,19 @@
   },
   "issuers": {
     "seo": {
-      "title": "Sécuriser et tokeniser votre fonds",
-      "description": "Sereel fournit aux gérants des clés post-quantiques, des données investisseurs chiffrées et l'émission tokenisée de fonds de private credit et de revenu fixe."
+      "title": "Sécuriser votre fonds, le distribuer partout",
+      "description": "Sereel fournit aux gérants des clés post-quantiques et des données investisseurs chiffrées, puis distribue leurs fonds à un réseau mondial d'allocateurs."
     },
     "eyebrow": "Pour les gérants de fonds",
     "hero": {
-      "heading": "Sécurisez d'abord votre fonds, puis tokenisez-le",
-      "lede": "Sereel chiffre les données de vos investisseurs, place les validations de votre équipe sur des clés matérielles post-quantiques et émet vos fonds de private credit, de revenu fixe, de financement de projet ou de dépôts tokenisés sur la même infrastructure. Vous gardez l'actif et la relation investisseur. Les allocateurs obtiennent des chiffres qu'ils peuvent vérifier.",
+      "heading": "Sécurisez votre fonds, puis distribuez-le dans le monde entier",
+      "lede": "Sereel chiffre les données de vos investisseurs, place les validations de votre équipe sur des clés matérielles post-quantiques et distribue vos fonds de private credit, de revenu fixe, de financement de projet ou de dépôts tokenisés auprès de notre réseau mondial d'allocateurs qualifiés. Vous gardez l'actif et la relation investisseur. Les allocateurs obtiennent des chiffres qu'ils peuvent vérifier.",
       "ctaPrimary": "Démarrer une émission",
       "ctaSecondary": "Comment fonctionne Sereel Verified"
     },
     "security": {
       "eyebrow": "Sécurité",
-      "heading": "Ce que chaque fonds obtient, tokenisé ou non",
+      "heading": "Ce que chaque fonds obtient dès le premier jour",
       "items": {
         "encrypt": {
           "title": "Chiffrement post-quantique",

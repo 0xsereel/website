@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
   // Keep these identical to the static tags in index.html — crawlers that do
   // not execute JS see index.html, JS-rendering crawlers see these.
   defaultTitle: 'Sereel | Post-quantum security for fund managers',
-  defaultDescription: 'Sereel gives fund managers post-quantum encryption and hardware signing for investor data, approvals and NAVs, then tokenizes their funds on the same stack.',
+  defaultDescription: 'Sereel gives fund managers post-quantum encryption and hardware signing for investor data and NAVs, then distributes their funds to a global allocator network.',
   defaultKeywords: [
     'post-quantum security',
     'post-quantum encryption',
