@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import { Activity, FolderOpen, Landmark, ShieldCheck, Tags, UserCheck, type LucideIcon } from "lucide-react";
+import { Activity, Check, FolderOpen, Landmark, ShieldCheck, Tags, UserCheck, type LucideIcon } from "lucide-react";
 import { ReportingFlow } from "../Verified/ReportingFlow";
 import { ListingsAccessForm } from "../Forms/ListingsAccessForm";
 
@@ -11,6 +11,43 @@ const BENEFITS: { key: string; icon: LucideIcon }[] = [
   { key: "access", icon: UserCheck },
   { key: "documents", icon: FolderOpen },
 ];
+
+/** The hardware key: a picture of the closed device, so managers see what they get before the allocator section. */
+export const SignerShowcase = () => {
+  const { t } = useTranslation();
+  const points = t("home.signer.points", { returnObjects: true }) as string[];
+  return (
+    <section className="marketing-section signer-section" aria-labelledby="signer-title">
+      <div className="wrap signer-grid">
+        <div className="signer-media">
+          <img
+            src="/images/Signer/sereel-signer.webp"
+            srcSet="/images/Signer/sereel-signer-800.webp 800w, /images/Signer/sereel-signer.webp 1600w"
+            sizes="(max-width: 900px) 100vw, 55vw"
+            width={1600}
+            height={1000}
+            alt={t("home.signer.alt")}
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div className="signer-copy">
+          <span className="story-eyebrow mono lit">{t("home.signer.eyebrow")}</span>
+          <h2 id="signer-title">{t("home.signer.heading")}</h2>
+          <p>{t("home.signer.body")}</p>
+          <ul className="signer-points">
+            {points.map((point) => (
+              <li key={point}>
+                <Check size={16} strokeWidth={2} aria-hidden="true" />
+                {point}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+};
 
 export const Benefits = () => {
   const { t } = useTranslation();

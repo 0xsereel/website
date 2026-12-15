@@ -14,10 +14,10 @@
     "about": "À propos",
     "contact": "Contact",
     "viewListings": "Voir les offres",
-    "issuers": "Pour les émetteurs"
+    "issuers": "Pour les gérants de fonds"
   },
   "footer": {
-    "tagline": "Une émission vérifiable, au service de l'économie réelle.",
+    "tagline": "La sécurité post-quantique pour les gérants de fonds.",
     "copyright": "© 2026 Sereel Technologies Inc. Tous droits réservés.",
     "notice": "Les informations de ce site sont fournies à titre général et ne constituent ni une offre de vente ni une sollicitation d'offre d'achat de titres. Les offres sont réservées aux investisseurs éligibles, sur la base de leur documentation d'offre, et ne sont pas disponibles dans toutes les juridictions.",
     "groups": {
@@ -47,45 +47,57 @@
   },
   "home": {
     "seo": {
-      "title": "Émission vérifiable pour l'économie réelle",
-      "description": "Sereel est la couche d'attestation et de distribution des titres tokenisés : conformité, reporting et fiscalité automatisés sur les parts de fonds."
+      "title": "Sécurité post-quantique pour les gérants de fonds",
+      "description": "Sereel offre aux gérants de fonds le chiffrement post-quantique et la signature matérielle de leurs données et VNI, puis distribue leurs fonds aux allocateurs."
     },
     "hero": {
-      "title": "Une émission vérifiable, au service de l'économie réelle.",
-      "subhead": "Sereel est la couche d'attestation et de distribution des titres tokenisés. Nous automatisons la conformité, le reporting, la fiscalité et plus encore sur les parts de fonds, pour que les gérants se concentrent sur la gestion de leurs fonds et que les allocateurs y accèdent facilement et les intègrent à leurs portefeuilles.",
+      "title": "La sécurité post-quantique pour les gérants de fonds.",
+      "subhead": "Chiffrez les données de vos investisseurs et signez validations et VNI avec des clés post-quantiques conservées sur le matériel Sereel, puis distribuez vos fonds auprès de notre réseau mondial d'allocateurs.",
       "viewListings": "Voir les offres",
       "talk": "Nous contacter",
       "scroll": "Défiler"
     },
     "story": {
-      "issue": {
-        "eyebrow": "Ce que nous émettons",
-        "heading": "Distribution mondiale pour :"
+      "encrypt": {
+        "eyebrow": "Chiffrer",
+        "heading": "Des données investisseurs confidentielles pendant toute la vie du fonds.",
+        "body": "Les données volées aujourd'hui pourront être déchiffrées dès l'arrivée de grands ordinateurs quantiques. Sereel les chiffre dès maintenant avec des clés post-quantiques.",
+        "items": {
+          "records": {
+            "title": "Dossiers investisseurs",
+            "line": "Dossiers KYC et pièces d'identité, chiffrés au repos."
+          },
+          "documents": {
+            "title": "Documents du fonds",
+            "line": "Contrats de LP, side letters, rapports de VNI et données de transactions."
+          },
+          "keys": {
+            "title": "Clés sur matériel",
+            "line": "Les clés restent sur un signataire Sereel, validé par empreinte digitale, jamais sur un ordinateur portable."
+          }
+        }
       },
       "check": {
-        "eyebrow": "Comment vérifier",
-        "heading": "Chaque fonds Sereel Verified est signé à la source.",
-        "body": "Le trustee et l'administrateur du fonds signent chacun la VNI, et les soldes des actifs proviennent directement du dépositaire."
+        "eyebrow": "Signer",
+        "heading": "Chaque validation et chaque VNI signées avec des clés post-quantiques.",
+        "body": "Votre équipe, le trustee et l'administrateur du fonds signent sur le matériel Sereel, et les soldes proviennent directement du dépositaire. Les allocateurs peuvent vérifier qui a signé quoi."
       },
-      "settle": {
-        "eyebrow": "Pourquoi tokeniser",
-        "heading": "Des parts de fonds qui se règlent et circulent comme il se doit.",
-        "items": {
-          "settlement": {
-            "title": "Règlement T+0",
-            "line": "Les souscriptions et les transferts se règlent le jour même, pas plusieurs jours plus tard."
-          },
-          "transfers": {
-            "title": "Transferts secondaires",
-            "line": "Les porteurs peuvent céder leurs parts à d'autres investisseurs éligibles, dans le cadre des conditions du fonds."
-          },
-          "liquidity": {
-            "title": "Liquidité instantanée limitée",
-            "line": "Lorsque le fonds le prévoit, les porteurs peuvent racheter une partie de leur position instantanément, dans des limites fixées."
-          }
-        },
-        "link": "Comment fonctionne l'accès"
+      "issue": {
+        "eyebrow": "Distribuer",
+        "heading": "Votre clé matérielle ouvre votre fonds à notre réseau mondial d'allocateurs :",
+        "body": "Des allocateurs qualifiés du monde entier voient votre VNI signée et peuvent souscrire directement, avec un règlement des parts en T+0."
       }
+    },
+    "signer": {
+      "eyebrow": "Le signataire",
+      "heading": "Découvrez votre clé matérielle.",
+      "body": "Chaque approbateur de votre équipe reçoit un signataire post-quantique Sereel. Une pression sur le capteur d'empreinte valide une souscription, un rachat ou une VNI.",
+      "points": [
+        "Signatures post-quantiques, vérifiées on-chain",
+        "Validation par empreinte digitale, sans mot de passe",
+        "Se branche en USB-C et fonctionne avec l'application Sereel"
+      ],
+      "alt": "Le signataire post-quantique Sereel : un boîtier noir arrondi avec un capteur d'empreinte cerclé de vert"
     },
     "benefits": {
       "heading": "Ce que reçoivent les allocateurs",
@@ -134,7 +146,7 @@
         },
         "sereel": {
           "title": "Sereel",
-          "sub": "Contrôle et enregistre"
+          "sub": "Vérifie les signatures"
         },
         "listing": {
           "title": "La fiche",
@@ -232,15 +244,33 @@
   },
   "issuers": {
     "seo": {
-      "title": "Émettre avec Sereel",
-      "description": "Sereel structure et émet du private credit, du capital-risque, du revenu fixe et du financement de projet avec reporting VNI pour investisseurs qualifiés."
+      "title": "Sécuriser votre fonds, le distribuer partout",
+      "description": "Sereel fournit aux gérants des clés post-quantiques et des données investisseurs chiffrées, puis distribue leurs fonds à un réseau mondial d'allocateurs."
     },
-    "eyebrow": "Pour les émetteurs",
+    "eyebrow": "Pour les gérants de fonds",
     "hero": {
-      "heading": "Votre partenaire mondial de référence pour l'émission",
-      "lede": "Sereel structure, émet et reporte sur le private credit, le capital-risque, les titres à revenu fixe et le financement de projet. Vous gardez l'actif et la relation investisseur. Les investisseurs obtiennent des chiffres qu'ils peuvent vérifier.",
+      "heading": "Sécurisez votre fonds, puis distribuez-le dans le monde entier",
+      "lede": "Sereel chiffre les données de vos investisseurs, place les validations de votre équipe sur des clés matérielles post-quantiques et distribue vos fonds de private credit, de revenu fixe, de financement de projet ou de dépôts tokenisés auprès de notre réseau mondial d'allocateurs qualifiés. Vous gardez l'actif et la relation investisseur. Les allocateurs obtiennent des chiffres qu'ils peuvent vérifier.",
       "ctaPrimary": "Démarrer une émission",
       "ctaSecondary": "Comment fonctionne Sereel Verified"
+    },
+    "security": {
+      "eyebrow": "Sécurité",
+      "heading": "Ce que chaque fonds obtient dès le premier jour",
+      "items": {
+        "encrypt": {
+          "title": "Chiffrement post-quantique",
+          "body": "Dossiers investisseurs, side letters et documents de transaction chiffrés avec des clés post-quantiques."
+        },
+        "sign": {
+          "title": "Signataires matériels",
+          "body": "Chaque approbateur signe sur un signataire Sereel, déverrouillé par empreinte digitale."
+        },
+        "approvals": {
+          "title": "Règles de validation",
+          "body": "Souscriptions, rachats et validations de VNI exigent les approbateurs que vous choisissez."
+        }
+      }
     },
     "roles": {
       "eyebrow": "Qui fait quoi",
@@ -257,6 +287,7 @@
       "sereelRuns": {
         "heading": "Sereel gère",
         "items": [
+          "Des clés post-quantiques et le chiffrement pour votre équipe",
           "Le véhicule d'émission adapté à votre vertical",
           "L'émission avec des règles d'éligibilité et de transfert inscrites dans le contrat",
           "Les souscriptions, rachats et transferts",

@@ -14,10 +14,10 @@
     "about": "About",
     "contact": "Contact",
     "viewListings": "View listings",
-    "issuers": "For issuers"
+    "issuers": "For fund managers"
   },
   "footer": {
-    "tagline": "Verifiable, real-economy issuance.",
+    "tagline": "Post-quantum security for fund managers.",
     "copyright": "© 2026 Sereel Technologies Inc. All rights reserved.",
     "notice": "The information on this website is general information and is not an offer to sell, or a solicitation of an offer to buy, any security. Offerings are made only to eligible investors through their offering documents and are not available in every jurisdiction.",
     "groups": {
@@ -47,45 +47,57 @@
   },
   "home": {
     "seo": {
-      "title": "Verifiable, real-economy issuance",
-      "description": "Sereel is the attestation and distribution layer for tokenized securities, automating compliance, reporting and tax on fund units."
+      "title": "Post-quantum security for fund managers",
+      "description": "Sereel gives fund managers post-quantum encryption and hardware signing for investor data and NAVs, then distributes their funds to a global allocator network."
     },
     "hero": {
-      "title": "Verifiable, real-economy issuance.",
-      "subhead": "Sereel is the attestation and distribution layer for tokenized securities. We automate compliance, reporting, tax and more on fund units, so managers can focus on running their funds and allocators can access them easily and build them into their portfolios.",
+      "title": "Post-quantum security for fund managers.",
+      "subhead": "Encrypt investor data and sign approvals and NAVs with post-quantum keys held on Sereel hardware, then distribute your funds to our global allocator network.",
       "viewListings": "View listings",
       "talk": "Talk to us",
       "scroll": "Scroll"
     },
     "story": {
-      "issue": {
-        "eyebrow": "What we issue",
-        "heading": "Global distribution for:"
+      "encrypt": {
+        "eyebrow": "Encrypt",
+        "heading": "Investor data that stays private for the life of the fund.",
+        "body": "Data stolen today can be decrypted once large quantum computers arrive. Sereel encrypts it with post-quantum keys now.",
+        "items": {
+          "records": {
+            "title": "Investor records",
+            "line": "KYC files and identity documents, encrypted at rest."
+          },
+          "documents": {
+            "title": "Fund documents",
+            "line": "LP agreements, side letters, NAV packs and deal data."
+          },
+          "keys": {
+            "title": "Keys on hardware",
+            "line": "Keys stay on a Sereel signer, approved by fingerprint, never on a laptop."
+          }
+        }
       },
       "check": {
-        "eyebrow": "How you can check it",
-        "heading": "Every Sereel Verified fund is signed at the source.",
-        "body": "The trustee and the fund administrator each sign the NAV, and asset balances come straight from the custodian."
+        "eyebrow": "Sign",
+        "heading": "Every approval and NAV signed with post-quantum keys.",
+        "body": "Your team, the trustee and the fund administrator sign on Sereel hardware, and balances come straight from the custodian. Allocators can check who signed what."
       },
-      "settle": {
-        "eyebrow": "Why tokenized",
-        "heading": "Fund units that settle and move like they should.",
-        "items": {
-          "settlement": {
-            "title": "T+0 settlement",
-            "line": "Subscriptions and transfers settle the same day, not days later."
-          },
-          "transfers": {
-            "title": "Secondary transfers",
-            "line": "Holders can transfer units to other eligible investors, within the fund's terms."
-          },
-          "liquidity": {
-            "title": "Limited instant liquidity",
-            "line": "Where a fund offers it, holders can redeem part of a position instantly, up to set limits."
-          }
-        },
-        "link": "See how access works"
+      "issue": {
+        "eyebrow": "Distribute",
+        "heading": "Your hardware key opens your fund to our global allocator network:",
+        "body": "Qualified allocators worldwide see your signed NAV and can subscribe directly, with units settling T+0."
       }
+    },
+    "signer": {
+      "eyebrow": "The signer",
+      "heading": "Meet your hardware key.",
+      "body": "Every approver on your team gets a Sereel post-quantum signer. A touch on the fingerprint sensor approves a subscription, a redemption or a NAV.",
+      "points": [
+        "Post-quantum signatures, verified on-chain",
+        "Fingerprint approval, no passwords",
+        "Plugs in over USB-C and works with the Sereel app"
+      ],
+      "alt": "The Sereel post-quantum signer: a black rounded device with a green-ringed fingerprint sensor"
     },
     "benefits": {
       "heading": "What allocators get",
@@ -134,7 +146,7 @@
         },
         "sereel": {
           "title": "Sereel",
-          "sub": "Checks and records"
+          "sub": "Verifies the signatures"
         },
         "listing": {
           "title": "The listing",
@@ -232,15 +244,33 @@
   },
   "issuers": {
     "seo": {
-      "title": "Issue with Sereel",
-      "description": "Issue private credit, venture capital, fixed income and project finance with Sereel: structuring, signed NAV reporting and access to qualified allocators."
+      "title": "Secure your fund, distribute globally",
+      "description": "Sereel gives fund managers post-quantum keys and encrypted investor data, then distributes their funds to a global network of qualified allocators."
     },
-    "eyebrow": "For issuers",
+    "eyebrow": "For fund managers",
     "hero": {
-      "heading": "Your go-to global issuance partner",
-      "lede": "Sereel structures, issues and reports private credit, venture capital, fixed income and project finance. You keep the asset and the investor relationship. Allocators get numbers they can check.",
+      "heading": "Secure your fund, then distribute globally",
+      "lede": "Sereel encrypts your investor data, puts your team's approvals on post-quantum hardware keys, and distributes your private credit, fixed income, project finance or tokenized deposit funds to our global network of qualified allocators. You keep the asset and the investor relationship. Allocators get numbers they can check.",
       "ctaPrimary": "Start an issuance",
       "ctaSecondary": "How Sereel Verified works"
+    },
+    "security": {
+      "eyebrow": "Security",
+      "heading": "What every fund gets from day one",
+      "items": {
+        "encrypt": {
+          "title": "Post-quantum encryption",
+          "body": "Investor records, side letters and deal documents encrypted with post-quantum keys."
+        },
+        "sign": {
+          "title": "Hardware signers",
+          "body": "Each approver signs on a Sereel signer, unlocked by fingerprint."
+        },
+        "approvals": {
+          "title": "Approval rules",
+          "body": "Subscriptions, redemptions and NAV sign-offs need the approvers you choose."
+        }
+      }
     },
     "roles": {
       "eyebrow": "Who does what",
@@ -257,6 +287,7 @@
       "sereelRuns": {
         "heading": "Sereel runs",
         "items": [
+          "Post-quantum keys and encryption for your team",
           "The issuing vehicle for your vertical",
           "Issuance with eligibility and transfer rules in the contract",
           "Subscriptions, redemptions and transfers",

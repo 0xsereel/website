@@ -40,7 +40,7 @@ body::before {
 }
 /* Containers that hold a mark keep its halo behind their own text. */
 .story-static-hero, .page-hero { position: relative; isolation: isolate }
-.inner-page { overflow-x: clip }
+/* No overflow clip on inner pages: body already hides horizontal overflow, and a clip here cut the About halo off at the content edge. */
 
 .home-page {
   overflow: visible;
@@ -154,6 +154,11 @@ body::before {
   font-size: 17px;
   line-height: 1.55;
   max-width: 46ch;
+}
+
+.story-panel-body p + .settle-tiles,
+.story-panel-body p + .vertical-tiles {
+  margin-top: 28px;
 }
 
 .story-panel-body.is-check {
@@ -329,6 +334,37 @@ body::before {
 .benefit-tile strong { font-size: 17px; color: var(--ink); align-self: end }
 .benefit-tile small { grid-column: 2; color: var(--ink-2); font-size: 14px; line-height: 1.45 }
 
+/* ─── Signer showcase ─── */
+.signer-section { border-top: 1px solid var(--rule) }
+.signer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 80px);
+  align-items: center;
+}
+.signer-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  border: 1px solid var(--rule);
+  box-shadow: 0 30px 80px -30px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.signer-copy h2 {
+  font-family: var(--sans);
+  font-size: clamp(30px, 4vw, 54px);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+.signer-copy p { margin-top: 18px; max-width: 46ch; color: var(--ink-2); font-size: 17px; line-height: 1.55 }
+.signer-points { list-style: none; margin-top: 24px; display: grid; gap: 12px }
+.signer-points li { display: flex; align-items: center; gap: 10px; color: var(--ink); font-size: 15px }
+.signer-points svg { flex: 0 0 auto; color: var(--accent) }
+@media (max-width: 900px) {
+  .signer-grid { grid-template-columns: 1fr }
+}
+
 /* ─── Reporting flow ─── */
 .reporting-section { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); background: var(--bg-2) }
 
@@ -336,6 +372,7 @@ body::before {
   position: relative;
   aspect-ratio: 1000 / 320;
   max-width: 1180px;
+  margin: 0 auto;
 }
 .reporting-flow-lines {
   position: absolute;
