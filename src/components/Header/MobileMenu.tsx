@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { useGlobal } from "../../contexts/globals";
 import { useLang } from "../../i18n/LanguageProvider";
 import { track } from "../../utils/track";
-import { NAV_LINKS } from "./navigationData";
+import { NAV_LINKS, SOLUTION_LINKS } from "./navigationData";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
 export const MobileMenu = () => {
@@ -54,6 +54,12 @@ export const MobileMenu = () => {
         </div>
 
         <nav className="mobile-flat-links" aria-label={t("nav.primary")}>
+          <span className="mono">{t("nav.solutions")}</span>
+          {SOLUTION_LINKS.map((link) => (
+            <Link key={link.key} to={localize(link.href)} onClick={closeMenu}>
+              {t(`nav.${link.key}`)}
+            </Link>
+          ))}
           {NAV_LINKS.map((link) => (
             <Link
               key={link.key}

@@ -10,6 +10,7 @@ const staticRoutes = [
   "/",
   "/listings",
   "/issuers",
+  "/solutions/vasp-licensing",
   "/about",
   "/contact",
   "/blog",

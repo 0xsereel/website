@@ -9,6 +9,8 @@
     "changeLanguage": "Change language"
   },
   "nav": {
+    "solutions": "Solutions",
+    "vaspLicensing": "VASP licensing",
     "primary": "Primary navigation",
     "mobileLabel": "Sereel navigation",
     "about": "About",
@@ -493,13 +495,13 @@
   "contact": {
     "seo": {
       "title": "Contact",
-      "description": "Talk to the Sereel team about our listings, Sereel Verified, or issuing with Sereel. Offices in Chicago, Nairobi and Kigali."
+      "description": "Talk to the Sereel team about our listings, Sereel Verified, issuing with Sereel or VASP licensing help. Offices in Chicago, Nairobi and Kigali."
     },
     "eyebrow": "Contact",
     "hero": {
       "headingStart": "Let's",
       "headingHighlight": "talk.",
-      "lede": "Tell us what you are looking to invest in or issue. We respond within one business day."
+      "lede": "Tell us what you are looking to invest in or issue, or which licence you need help with. We respond within one business day."
     },
     "form": {
       "fields": {

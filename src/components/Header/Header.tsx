@@ -8,6 +8,7 @@ import { BRAND_REVEAL_EVENT } from "../../utils/brandReveal";
 import { track } from "../../utils/track";
 import { NAV_LINKS } from "./navigationData";
 import { LanguageSwitcher } from "./LanguageSwitcher";
+import { SolutionsMenu } from "./SolutionsMenu";
 import { ThemeToggle } from "./ThemeToggle";
 
 export const Header = () => {
@@ -42,6 +43,7 @@ export const Header = () => {
             </span>
           </Link>
           <div className="institutional-links" aria-label={t("nav.primary")}>
+            <SolutionsMenu />
             {NAV_LINKS.map((link) => (
               <RouterNavLink
                 key={link.key}

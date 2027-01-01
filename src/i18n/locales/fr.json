@@ -9,6 +9,8 @@
     "changeLanguage": "Changer de langue"
   },
   "nav": {
+    "solutions": "Solutions",
+    "vaspLicensing": "Licence VASP",
     "primary": "Navigation principale",
     "mobileLabel": "Navigation Sereel",
     "about": "À propos",
@@ -493,13 +495,13 @@
   "contact": {
     "seo": {
       "title": "Contact",
-      "description": "Échangez avec l'équipe Sereel sur nos offres, Sereel Verified ou une émission avec Sereel. Bureaux à Chicago, Nairobi et Kigali."
+      "description": "Échangez avec l'équipe Sereel sur nos offres, Sereel Verified, une émission avec Sereel ou une aide pour votre licence VASP. Bureaux à Chicago, Nairobi et Kigali."
     },
     "eyebrow": "Contact",
     "hero": {
       "headingStart": "",
       "headingHighlight": "Parlons-en.",
-      "lede": "Dites-nous dans quoi vous souhaitez investir ou ce que vous souhaitez émettre. Nous répondons sous un jour ouvré."
+      "lede": "Dites-nous dans quoi vous souhaitez investir, ce que vous souhaitez émettre ou pour quel agrément vous avez besoin d'aide. Nous répondons sous un jour ouvré."
     },
     "form": {
       "fields": {
