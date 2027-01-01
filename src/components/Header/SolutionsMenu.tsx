@@ -3,6 +3,7 @@ import { NavLink, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useLang } from "../../i18n/LanguageProvider";
 import { SOLUTION_LINKS } from "./navigationData";
+import { track } from "../../utils/track";
 
 // Open state is saved, not :hover, because touch Safari drops hover before the link's click.
 export const SolutionsMenu = () => {
@@ -50,7 +51,11 @@ export const SolutionsMenu = () => {
         <ul>
           {SOLUTION_LINKS.map((link) => (
             <li key={link.key}>
-              <NavLink to={localize(link.href)} onClick={() => setOpen(false)}>
+              <NavLink to={localize(link.href)} onClick={() => {
+                  if (link.key === "issuers") track("issuer_cta_click", { from: "nav" });
+                  setOpen(false);
+                }}
+              >
                 {t(`nav.${link.key}`)}
               </NavLink>
             </li>

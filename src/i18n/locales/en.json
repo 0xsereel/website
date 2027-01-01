@@ -15,16 +15,18 @@
     "mobileLabel": "Sereel navigation",
     "about": "About",
     "contact": "Contact",
-    "viewListings": "View listings",
-    "issuers": "For fund managers"
+    "issuers": "Tokenisation for funds",
+    "custody": "Custody and post-quantum signing",
+    "listings": "Listings",
+    "talk": "Talk to us"
   },
   "footer": {
-    "tagline": "Post-quantum security for fund managers.",
-    "copyright": "© 2026 Sereel Technologies Inc. All rights reserved.",
+    "tagline": "Post-quantum custody, tokenisation and licensing support for institutions.",
+    "copyright": "© 2027 Sereel Technologies, Inc. All rights reserved.",
     "notice": "The information on this website is general information and is not an offer to sell, or a solicitation of an offer to buy, any security. Offerings are made only to eligible investors through their offering documents and are not available in every jurisdiction.",
     "groups": {
-      "sereel": {
-        "title": "Sereel"
+      "solutions": {
+        "title": "Solutions"
       },
       "company": {
         "title": "Company",
@@ -49,161 +51,82 @@
   },
   "home": {
     "seo": {
-      "title": "Post-quantum security for fund managers",
-      "description": "Sereel gives fund managers post-quantum encryption and hardware signing for investor data and NAVs, then distributes their funds to a global allocator network."
+      "title": "Post-quantum custody and tokenisation for institutions",
+      "description": "Sereel builds custody with a post-quantum signer, tokenisation for funds, and licensing support for firms going into Kenya."
     },
     "hero": {
-      "title": "Post-quantum security for fund managers.",
-      "subhead": "Encrypt investor data and sign approvals and NAVs with post-quantum keys held on Sereel hardware, then distribute your funds to our global allocator network.",
-      "viewListings": "View listings",
+      "title": "Post-quantum security for firms that hold or issue digital assets",
+      "subhead": "Sereel is for institutions that want to hold more for their clients, reach more investors or open in Kenya.",
+      "buyers": {
+        "label": "Where to start",
+        "custody": "We hold assets for clients",
+        "issuers": "We run a fund or a family office",
+        "vaspLicensing": "We are going into Kenya"
+      },
       "talk": "Talk to us",
       "scroll": "Scroll"
     },
     "story": {
-      "encrypt": {
-        "eyebrow": "Encrypt",
-        "heading": "Investor data that stays private for the life of the fund.",
-        "body": "Data stolen today can be decrypted once large quantum computers arrive. Sereel encrypts it with post-quantum keys now.",
-        "items": {
-          "records": {
-            "title": "Investor records",
-            "line": "KYC files and identity documents, encrypted at rest."
-          },
-          "documents": {
-            "title": "Fund documents",
-            "line": "LP agreements, side letters, NAV packs and deal data."
-          },
-          "keys": {
-            "title": "Keys on hardware",
-            "line": "Keys stay on a Sereel signer, approved by fingerprint, never on a laptop."
-          }
-        }
+      "custody": {
+        "eyebrow": "Custody",
+        "heading": "Hold more for your clients, with a plan for quantum computers",
+        "body": "Several people approve each transaction. Your approvers can also test our post-quantum hardware signer with us.",
+        "facts": [
+          "You choose how many people must approve.",
+          "Bitcoin, EVM networks, Solana, Stellar and IOTA."
+        ],
+        "link": "See custody"
       },
-      "check": {
-        "eyebrow": "Sign",
-        "heading": "Every approval and NAV signed with post-quantum keys.",
-        "body": "Your team, the trustee and the fund administrator sign on Sereel hardware, and balances come straight from the custodian. Allocators can check who signed what."
+      "issuers": {
+        "eyebrow": "Tokenisation",
+        "heading": "Make your fund easier to join and easier to leave",
+        "body": "We issue your units or notes as tokens, and run subscriptions, redemptions and the investor register in one system.",
+        "facts": [
+          "You keep the fund and the investor relationship.",
+          "Built on the ERC-3643 and CMTAT standards."
+        ],
+        "link": "See tokenisation"
       },
-      "issue": {
-        "eyebrow": "Distribute",
-        "heading": "Your hardware key opens your fund to our global allocator network:",
-        "body": "Qualified allocators worldwide see your signed NAV and can subscribe directly, with units settling T+0."
+      "vaspLicensing": {
+        "eyebrow": "Licensing",
+        "heading": "Get your Kenyan VASP application ready",
+        "body": "We find what is missing, then prepare the technical half with your lawyers.",
+        "facts": [
+          "It starts with a written gap assessment.",
+          "Your firm applies and the regulator decides."
+        ],
+        "link": "See licensing"
       }
     },
     "signer": {
-      "eyebrow": "The signer",
-      "heading": "Meet your hardware key.",
-      "body": "Every approver on your team gets a Sereel post-quantum signer. A touch on the fingerprint sensor approves a subscription, a redemption or a NAV.",
-      "points": [
-        "Post-quantum signatures, verified on-chain",
-        "Fingerprint approval, no passwords",
-        "Plugs in over USB-C and works with the Sereel app"
-      ],
-      "alt": "The Sereel post-quantum signer: a black rounded device with a green-ringed fingerprint sensor"
+      "heading": "The Sereel signer",
+      "body": "The signer keeps signing keys on a separate device, off your team's laptops. Each approver confirms with a fingerprint. This is a first working version, and we are looking for institutions to test it with us.",
+      "cta": "Ask about a pilot",
+      "alt": "The Sereel signer, a black rounded device with a green ring around its fingerprint sensor"
     },
-    "benefits": {
-      "heading": "What allocators get",
-      "items": {
-        "compliant": {
-          "title": "Compliant issuance",
-          "line": "Investor eligibility and transfer rules are enforced in the contract."
-        },
-        "reporting": {
-          "title": "Live reporting",
-          "line": "NAV, holdings and documents update as they are signed."
-        },
-        "pricing": {
-          "title": "Transparent pricing",
-          "line": "Each NAV shows its inputs, its signers and when it was struck."
-        },
-        "custodians": {
-          "title": "Regulated custodians",
-          "line": "Assets are held with regulated custodians, named on every fund page."
-        },
-        "access": {
-          "title": "Qualified-purchaser access",
-          "line": "Listings open to qualified purchasers after a short review."
-        },
-        "documents": {
-          "title": "Documents in one place",
-          "line": "Prospectus, terms and reports sit together in one portal."
-        }
-      }
+    "credentials": {
+      "heading": "Credentials"
     },
-    "flow": {
-      "heading": "How a Sereel Verified fund reports",
-      "aria": "Custodian, fund administrator and trustee send signed data to Sereel, which publishes it to the listing with the Sereel Verified check.",
-      "nodes": {
-        "custodian": {
-          "title": "Custodian",
-          "sub": "Asset balances"
-        },
-        "administrator": {
-          "title": "Fund administrator",
-          "sub": "Signs the NAV"
-        },
-        "trustee": {
-          "title": "Trustee",
-          "sub": "Signs the NAV"
-        },
-        "sereel": {
-          "title": "Sereel",
-          "sub": "Verifies the signatures"
-        },
-        "listing": {
-          "title": "The listing",
-          "sub": "What allocators see"
-        }
-      }
-    },
-    "listingsBand": {
-      "heading": "See the listings",
-      "lede": "Listings are open to qualified purchasers. Tell us who you are and we will review your request and reply by email."
+    "closing": {
+      "heading": "Not sure which one you need?",
+      "body": "Tell us what you hold, what you want to issue or where you want to operate. We reply within one business day.",
+      "cta": "Talk to us",
+      "investors": "Looking to invest? Listings are open to qualified purchasers after a review."
     }
   },
   "verticals": {
     "items": {
       "privateCredit": {
-        "name": "Private credit",
-        "line": "Loans and receivables to operating businesses, issued as notes."
+        "name": "Private credit"
       },
       "tokenizedDeposits": {
-        "name": "Tokenized deposits",
-        "line": "Bank deposits and money-market balances, issued as redeemable tokens."
+        "name": "Tokenized deposits"
       },
       "fixedIncome": {
-        "name": "Fixed income",
-        "line": "Coupon-paying notes and units in bond and money-market funds."
+        "name": "Fixed income"
       },
       "projectFinance": {
-        "name": "Project finance",
-        "line": "Infrastructure and energy projects with contracted revenue."
-      }
-    }
-  },
-  "verified": {
-    "badge": "Sereel Verified",
-    "sample": "Sample",
-    "sampleAria": "Sample of the Sereel Verified panel",
-    "note": "Confirms where the numbers came from and who signed them. Not a rating, recommendation or advice.",
-    "checks": {
-      "trustee": {
-        "label": "Trustee signature",
-        "detail": "Signed by the trustee"
-      },
-      "administrator": {
-        "label": "Administrator signature",
-        "detail": "Signed by the fund administrator"
-      },
-      "custodian": {
-        "label": "Custodian-connected NAV",
-        "detail": "Balances from the custodian"
-      }
-    },
-    "states": {
-      "lapsed": {
-        "pill": "Verification lapsed",
-        "detail": "Late since the last reporting date"
+        "name": "Project finance"
       }
     }
   },
@@ -246,147 +169,101 @@
   },
   "issuers": {
     "seo": {
-      "title": "Secure your fund, distribute globally",
-      "description": "Sereel gives fund managers post-quantum keys and encrypted investor data, then distributes their funds to a global network of qualified allocators."
+      "title": "Tokenisation for funds, asset managers and family offices",
+      "description": "Sereel issues fund units and notes as tokens, and runs subscriptions, redemptions and the investor register in one system. You keep the fund."
     },
-    "eyebrow": "For fund managers",
     "hero": {
-      "heading": "Secure your fund, then distribute globally",
-      "lede": "Sereel encrypts your investor data, puts your team's approvals on post-quantum hardware keys, and distributes your private credit, fixed income, project finance or tokenized deposit funds to our global network of qualified allocators. You keep the asset and the investor relationship. Allocators get numbers they can check.",
-      "ctaPrimary": "Start an issuance",
-      "ctaSecondary": "How Sereel Verified works"
+      "label": "Tokenisation for funds",
+      "heading": "Make your fund easier to join and easier to leave",
+      "body": "More investors can say yes when joining takes less paperwork and there is a clear way out. Sereel issues your units or notes as tokens and runs the work around them. You keep the fund and the investor relationship.",
+      "cta": "Tell us about your fund",
+      "alt": "Sereel's token review screen for a sample bond on the Ethereum Sepolia test network"
     },
-    "security": {
-      "eyebrow": "Security",
-      "heading": "What every fund gets from day one",
-      "items": {
-        "encrypt": {
-          "title": "Post-quantum encryption",
-          "body": "Investor records, side letters and deal documents encrypted with post-quantum keys."
+    "audience": {
+      "label": "Who it is for",
+      "heading": "Funds, asset managers and family offices",
+      "items": [
+        "You manage private credit, fixed income, project finance or another private fund",
+        "Investors have asked how they can sell before the fund ends, or you are about to raise a new fund",
+        "Your fund or issuing company exists, or your lawyers are setting it up",
+        "You sell to professional or qualified investors"
+      ]
+    },
+    "problem": {
+      "label": "The problem",
+      "heading": "Every change of hands is manual",
+      "paragraphs": [
+        "When an investor wants to leave early, someone has to find a buyer, check them, prepare the papers and update the register. A new investor means much of the same work again. Small tickets stop being worth it, and some investors stay away because they cannot see how they would get out."
+      ]
+    },
+    "get": {
+      "label": "What you get",
+      "heading": "What Sereel runs for you",
+      "items": [
+        {
+          "title": "Your units or notes as tokens",
+          "body": "Built on ERC-3643 and CMTAT, two open standards for regulated securities."
         },
-        "sign": {
-          "title": "Hardware signers",
-          "body": "Each approver signs on a Sereel signer, unlocked by fingerprint."
+        {
+          "title": "Subscriptions and redemptions",
+          "body": "Investors ask to join or leave, and you process the requests at the fund's net asset value."
         },
-        "approvals": {
-          "title": "Approval rules",
-          "body": "Subscriptions, redemptions and NAV sign-offs need the approvers you choose."
+        {
+          "title": "One investor register",
+          "body": "Holders and transfers are on one record that your administrator can reconcile against."
         }
-      }
+      ]
+    },
+    "steps": {
+      "label": "How it works",
+      "heading": "From first call to first investor",
+      "items": [
+        {
+          "title": "First call",
+          "body": "You tell us about the fund, its investors and your date."
+        },
+        {
+          "title": "Rules",
+          "body": "We turn the terms in your documents into rules in the token."
+        },
+        {
+          "title": "Test",
+          "body": "You and your administrator try the full cycle on a test network."
+        },
+        {
+          "title": "Issue",
+          "body": "Units or notes go to the investors you have approved."
+        },
+        {
+          "title": "Run",
+          "body": "Subscriptions, redemptions and transfers use the same record."
+        }
+      ]
     },
     "roles": {
-      "eyebrow": "Who does what",
-      "heading": "You issue the asset, we give allocators real-time data",
-      "youBring": {
-        "heading": "You bring",
-        "items": [
-          "The asset or fund",
-          "Offering documents and disclosures",
-          "The investor relationship",
-          "Your trustee, fund administrator and custodian (or we help you appoint them)"
-        ]
-      },
-      "sereelRuns": {
-        "heading": "Sereel runs",
-        "items": [
-          "Post-quantum keys and encryption for your team",
-          "The issuing vehicle for your vertical",
-          "Issuance with eligibility and transfer rules in the contract",
-          "Subscriptions, redemptions and transfers",
-          "Signed NAV reporting through Sereel Verified",
-          "Access for qualified purchasers through the listings"
-        ]
-      }
-    },
-    "process": {
-      "eyebrow": "How it works",
-      "heading": "How an issuance runs",
-      "steps": {
-        "intake": {
-          "title": "Intake",
-          "body": "Tell us about the asset, size and timeline."
+      "label": "Who does what",
+      "columns": [
+        {
+          "title": "You bring",
+          "body": "the fund or issuing company, its legal documents, your administrator and custodian, and your investors."
         },
-        "structure": {
-          "title": "Structure",
-          "body": "We match a vehicle to your vertical."
-        },
-        "connect": {
-          "title": "Connect reporting",
-          "body": "Your trustee, administrator, auditor and custodian are onboarded to sign and send data."
-        },
-        "issue": {
-          "title": "Issue",
-          "body": "Units or notes are issued with eligibility and transfer rules set by your documents."
-        },
-        "list": {
-          "title": "List",
-          "body": "Qualified purchasers who pass review can see the listing."
-        },
-        "report": {
-          "title": "Report and administer",
-          "body": "Each cycle the NAV is signed, published and checked; subscriptions, redemptions and distributions run on the same record."
+        {
+          "title": "Sereel brings",
+          "body": "the tokens, the rules in them, and the system for subscriptions, redemptions and the register."
         }
-      }
-    },
-    "automation": {
-      "eyebrow": "Automation",
-      "heading": "What runs automatically",
-      "items": {
-        "eligibility": {
-          "title": "Eligibility rules in the contract",
-          "body": "Investor types, jurisdictions, holding periods and concentration limits are enforced on every transfer."
-        },
-        "reporting": {
-          "title": "Signed reporting",
-          "body": "Your NAV goes out with trustee and administrator signatures and custodian balances."
-        },
-        "register": {
-          "title": "One register",
-          "body": "Holders, transfers and distributions sit on one record your administrator can reconcile against."
-        },
-        "settlement": {
-          "title": "Same-day settlement",
-          "body": "Subscriptions and transfers settle T+0."
-        },
-        "compliance": {
-          "title": "Compliance and tax reporting",
-          "body": "Regulatory and tax reports are generated from the same record."
-        },
-        "distribution": {
-          "title": "Qualified distribution",
-          "body": "Your listing is shown only to reviewed qualified purchasers."
-        }
-      }
-    },
-    "verified": {
-      "eyebrow": "Reporting",
-      "body": "When all three checks are current, your listing shows the Sereel Verified check. If one is late, the listing says which and since when."
-    },
-    "readiness": {
-      "eyebrow": "Readiness",
-      "heading": "What to have ready.",
-      "items": [
-        "A defined asset or fund structure",
-        "Legal and regulatory review",
-        "Investor eligibility rules",
-        "Custody and recovery design",
-        "A distribution plan",
-        "A reporting framework",
-        "Governance approvals",
-        "A technical integration plan"
       ],
-      "footnote": "Missing some of these? Tell us in the form. We can help with most of them."
+      "note": "Tokens do not bring buyers by themselves. If it suits your fund, we can also show it in our listings, which are open to qualified purchasers after a review."
     },
     "credentials": {
-      "eyebrow": "Credentials",
-      "heading": "Backed by recognised standards."
+      "heading": "Credentials"
     },
+    "formHeading": "Tell us about your fund",
     "form": {
       "name": "Name",
       "email": "Email",
       "firm": "Firm",
       "role": "Role",
-      "vertical": "Vertical",
+      "vertical": "Type of asset",
       "assetCountry": "Asset or fund country",
       "size": "Deal size",
       "timeline": "Timeline",
@@ -439,19 +316,18 @@
   "about": {
     "seo": {
       "title": "About Sereel",
-      "description": "Sereel is the issuance and reporting layer for real-economy investments, operating from Chicago, Nairobi and Kigali."
+      "description": "Sereel builds custody, tokenisation and licensing support for institutions, from Chicago, Nairobi and Kigali."
     },
     "eyebrow": "About",
     "hero": {
-      "headingStart": "The issuance and reporting layer for",
-      "headingHighlight": "real-economy investments.",
-      "lede": "Sereel structures, issues and reports investments in private credit, venture capital, fixed income and project finance, so allocators can check what they own."
+      "heading": "We build the systems institutions need to work with digital assets",
+      "lede": "Sereel is for firms that hold assets for others, issue funds and notes, or need a licence in Kenya. We supply the technology and do the technical work with you."
     },
     "mission": {
       "eyebrow": "Mission",
-      "heading": "Why we build.",
-      "paragraph1": "Sereel works where traditional finance meets digital assets. We help institutions issue, settle and manage investments with compliance enforced at the contract layer.",
-      "paragraph2": "Issuers own the asset, the documents, the investor relationship and the performance. Sereel owns the rails that keep the operating model controlled, auditable and open to verification."
+      "heading": "What we do, and what stays with you",
+      "paragraph1": "Sereel works where traditional finance meets digital assets. We build custody technology, issue fund units and notes as tokens, and prepare the technical half of licence applications.",
+      "paragraph2": "You stay the issuer, the custodian or the licence holder. Your lawyers give the legal advice, and the regulator makes its own decision."
     },
     "credentials": {
       "eyebrow": "Credentials",
@@ -495,13 +371,13 @@
   "contact": {
     "seo": {
       "title": "Contact",
-      "description": "Talk to the Sereel team about our listings, Sereel Verified, issuing with Sereel or VASP licensing help. Offices in Chicago, Nairobi and Kigali."
+      "description": "Talk to Sereel about custody and post-quantum signing, tokenising a fund, or a Kenyan VASP licence. Offices in Chicago, Nairobi and Kigali."
     },
     "eyebrow": "Contact",
     "hero": {
       "headingStart": "Let's",
       "headingHighlight": "talk.",
-      "lede": "Tell us what you are looking to invest in or issue, or which licence you need help with. We respond within one business day."
+      "lede": "Tell us what you hold, what you want to issue, or which licence you need. We reply within one business day."
     },
     "form": {
       "fields": {
@@ -1246,6 +1122,235 @@
         "email": "Email: legal@sereel.com",
         "website": "Website: https://sereel.com"
       }
+    }
+  },
+  "custody": {
+    "seo": {
+      "title": "Institutional custody with post-quantum signing",
+      "description": "Custody technology for exchanges, trust companies, banks and wealth platforms: wallets with several approvers and a post-quantum hardware signer to pilot."
+    },
+    "hero": {
+      "label": "Custody and post-quantum signing",
+      "heading": "Hold more for your clients, and show them how it is protected",
+      "body": "Sereel builds custody technology for institutions. Several people approve each transaction, and you can pilot our post-quantum hardware signer. You stay the custodian and keep the client.",
+      "cta": "Ask about a pilot"
+    },
+    "audience": {
+      "label": "Who it is for",
+      "heading": "Firms that hold digital assets for other people",
+      "items": [
+        "You run an exchange, a trust company, a bank or a wealth platform",
+        "You hold your own licence, or work with a licensed custodian",
+        "You would rather buy custody technology than build it",
+        "You follow US NIST standards, or you hold assets on Canton"
+      ]
+    },
+    "problem": {
+      "label": "The problem",
+      "heading": "Your keys will have to change, and that takes time",
+      "paragraphs": [
+        "A large enough quantum computer could work out a private key and sign in your name. Nobody knows when one will exist. But changing the keys behind client assets means new devices, new approvals and a date for each network, so it helps to have the plan written before a client asks for it.",
+        "On 30 December 2026 NIST, the US standards body, brought its dates forward. Common elliptic-curve keys, including P-256 and Ed25519, are deprecated now and disallowed after 31 December 2027 for those who follow its standards."
+      ],
+      "link": "Read the NIST notice"
+    },
+    "get": {
+      "label": "What you get",
+      "heading": "Wallets, a signer and a written plan",
+      "items": [
+        {
+          "title": "Wallets with several approvers",
+          "body": "You decide who can approve and how many must agree before anything moves. Available for Bitcoin, EVM networks, Solana, Stellar and IOTA."
+        },
+        {
+          "title": "The Sereel signer",
+          "body": "A separate device that holds the signing key and asks for a fingerprint. It is a first working version, offered for pilots."
+        },
+        {
+          "title": "A plan for your keys",
+          "body": "A written list of the keys you use, the networks they are on, and when each can move to post-quantum signatures."
+        }
+      ]
+    },
+    "networks": {
+      "label": "What each network accepts",
+      "heading": "Each network moves at its own pace",
+      "body": "A device cannot make an asset post-quantum on its own. The network has to accept the new signature first. This is where five of them stood on 1 January 2027.",
+      "columns": {
+        "network": "Network",
+        "status": "Post-quantum signatures"
+      },
+      "rows": [
+        {
+          "network": "Canton",
+          "status": "Accepts post-quantum signatures, by choice, since 19 December 2026. Existing wallets are due to follow in the first quarter of 2027."
+        },
+        {
+          "network": "Stellar",
+          "status": "Accepts them in smart contract accounts. Regular accounts do not have them yet."
+        },
+        {
+          "network": "Solana",
+          "status": "Regular accounts do not have them yet. Developers are aiming for early 2027."
+        },
+        {
+          "network": "Ethereum",
+          "status": "Regular accounts do not have them yet. An upgrade is planned for 2027, with no fixed date."
+        },
+        {
+          "network": "Bitcoin",
+          "status": "Does not accept them."
+        }
+      ]
+    },
+    "steps": {
+      "label": "How it works",
+      "heading": "How a pilot runs",
+      "items": [
+        {
+          "title": "First call",
+          "body": "You tell us what you hold, on which networks, and who approves today."
+        },
+        {
+          "title": "Key review",
+          "body": "We list your keys with your team and write the plan."
+        },
+        {
+          "title": "Pilot",
+          "body": "Your approvers try the wallets and the signer with test assets."
+        },
+        {
+          "title": "Your decision",
+          "body": "You see the results, then choose whether to go further."
+        }
+      ]
+    },
+    "roles": {
+      "label": "Who does what",
+      "body": "Sereel supplies the technology. You, or the licensed custodian you work with, hold the client relationship and the licence."
+    },
+    "closing": {
+      "heading": "Start with one call about your keys",
+      "cta": "Ask about a pilot"
+    }
+  },
+  "licensing": {
+    "seo": {
+      "title": "Kenya VASP licence application support",
+      "description": "Sereel helps firms applying for a Kenyan VASP licence: a paid gap assessment, then the technical half of the application, alongside your own lawyers."
+    },
+    "hero": {
+      "label": "Solutions · Kenya VASP licensing",
+      "heading": "Operate, grow volume and take on institutional clients in Kenya",
+      "body": "To do that as a virtual asset firm, you need a licence. Sereel helps you get your application ready. We find what is missing, then prepare the technical half with your lawyers.",
+      "cta": "Ask about a gap assessment"
+    },
+    "problem": {
+      "label": "The problem",
+      "heading": "You know you need the licence. The file is the hard part.",
+      "paragraphs": [
+        "The application asks for your systems, controls and policies in writing, with an independent audit beside them. Your lawyers can write the legal half. Someone who knows the systems has to write the rest."
+      ]
+    },
+    "audience": {
+      "label": "Who it is for",
+      "heading": "Firms applying for a VASP licence in Kenya",
+      "items": [
+        "You provide virtual asset services in or from Kenya, or plan to",
+        "You intend to apply for a licence, or have already started",
+        "You have a lawyer on the application, or will appoint one",
+        "You can fund the work to get ready. Most licence categories also require minimum paid-up and liquid capital, and the amount depends on the category"
+      ]
+    },
+    "get": {
+      "label": "What you get",
+      "heading": "A gap list, a plan and the technical half",
+      "items": [
+        {
+          "title": "Gap assessment",
+          "body": "This comes first and is paid. It is a written list of what stands between your firm and a licence application."
+        },
+        {
+          "title": "A plan to close each gap",
+          "body": "The plan says what has to change for each gap, who does it and in what order."
+        },
+        {
+          "title": "The technical half of the application",
+          "body": "The documents on your systems and controls, prepared with your lawyers so they match the legal half."
+        }
+      ],
+      "coversHeading": "What the technical half covers",
+      "covers": [
+        "ICT systems and how they are run",
+        "Cybersecurity",
+        "Safeguarding of client assets, where you hold them",
+        "Anti-money laundering, counter terrorism and proliferation financing controls, including transaction monitoring",
+        "Business continuity and disaster recovery",
+        "Data protection",
+        "Record keeping"
+      ],
+      "audit": "Your application also needs an independent information systems audit, including a vulnerability assessment and penetration test. Sereel does not provide these."
+    },
+    "steps": {
+      "label": "How it works",
+      "heading": "From first conversation to application",
+      "items": [
+        {
+          "title": "First conversation",
+          "body": "You tell us what your firm does and where the application stands."
+        },
+        {
+          "title": "Gap assessment",
+          "body": "We review your systems, controls and documents, then give you the gaps and the plan."
+        },
+        {
+          "title": "Close the gaps",
+          "body": "Your team makes the changes in the plan."
+        },
+        {
+          "title": "Technical half",
+          "body": "We draft the technical documents with your team and your lawyers."
+        },
+        {
+          "title": "You apply",
+          "body": "Your firm submits the application. The regulator decides."
+        }
+      ]
+    },
+    "roles": {
+      "label": "Who does what",
+      "heading": "What Sereel does and what your lawyer does",
+      "columns": [
+        {
+          "title": "Sereel",
+          "items": [
+            "Runs the gap assessment",
+            "Writes the plan to close the gaps",
+            "Prepares the technical half of the application",
+            "Works with your lawyer so the technical and legal parts agree"
+          ]
+        },
+        {
+          "title": "Your lawyer",
+          "items": [
+            "Gives the legal advice",
+            "Confirms which licence you need",
+            "Prepares the legal half of the application",
+            "Handles legal questions from the regulator"
+          ]
+        }
+      ],
+      "note": "Sereel does not give legal advice and cannot promise a licence. Your firm also arranges its own capital and its independent audit and penetration test."
+    },
+    "nyansa": {
+      "label": "Nyansa",
+      "heading": "Sereel's compliance engineer",
+      "body": "Nyansa is Sereel's compliance engineer for different VASP jurisdictions. Kenya is first. South Africa, Nigeria, Ghana and Rwanda are in preparation.",
+      "link": "Visit the Nyansa site"
+    },
+    "closing": {
+      "label": "Start",
+      "heading": "Start with the gap assessment"
     }
   }
 }

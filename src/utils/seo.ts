@@ -5,8 +5,8 @@ export const SITE_CONFIG = {
   url: 'https://www.sereel.com',
   // Keep these identical to the static tags in index.html — crawlers that do
   // not execute JS see index.html, JS-rendering crawlers see these.
-  defaultTitle: 'Sereel | Post-quantum security for fund managers',
-  defaultDescription: 'Sereel gives fund managers post-quantum encryption and hardware signing for investor data and NAVs, then distributes their funds to a global allocator network.',
+  defaultTitle: 'Sereel | Post-quantum custody and tokenisation for institutions',
+  defaultDescription: 'Sereel builds custody with a post-quantum signer, tokenisation for funds, and licensing support for firms going into Kenya.',
   defaultKeywords: [
     'post-quantum security',
     'post-quantum encryption',

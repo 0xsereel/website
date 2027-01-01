@@ -32,6 +32,7 @@ export const MobileMenu = () => {
       id="mobile-navigation"
       className={`institutional-mobile-menu ${isMobileMenuOpen ? "open" : "closed"}`}
       aria-hidden={!isMobileMenuOpen}
+      inert={!isMobileMenuOpen}
       role="dialog"
       aria-modal={isMobileMenuOpen}
       aria-label={t("nav.mobileLabel")}
@@ -56,11 +57,6 @@ export const MobileMenu = () => {
         <nav className="mobile-flat-links" aria-label={t("nav.primary")}>
           <span className="mono">{t("nav.solutions")}</span>
           {SOLUTION_LINKS.map((link) => (
-            <Link key={link.key} to={localize(link.href)} onClick={closeMenu}>
-              {t(`nav.${link.key}`)}
-            </Link>
-          ))}
-          {NAV_LINKS.map((link) => (
             <Link
               key={link.key}
               to={localize(link.href)}
@@ -72,10 +68,15 @@ export const MobileMenu = () => {
               {t(`nav.${link.key}`)}
             </Link>
           ))}
+          {NAV_LINKS.map((link) => (
+            <Link key={link.key} to={localize(link.href)} onClick={closeMenu}>
+              {t(`nav.${link.key}`)}
+            </Link>
+          ))}
         </nav>
 
-        <Link to={localize("/listings")} className="institutional-mobile-cta" onClick={closeMenu}>
-          {t("nav.viewListings")}
+        <Link to={localize("/contact")} className="institutional-mobile-cta" onClick={closeMenu}>
+          {t("nav.talk")}
         </Link>
       </div>
     </div>

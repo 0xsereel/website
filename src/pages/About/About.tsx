@@ -3,6 +3,7 @@ import { SEO } from "../../components/SEO";
 import { useLang } from "../../i18n/LanguageProvider";
 import { SereelMark } from "../../components/Brand/SereelMark";
 import { Credentials } from "../../components/Credentials/Credentials";
+import { Block } from "../../components/Page/PageBlocks";
 
 const LOCATIONS = ["chicago", "nairobi", "kigali"] as const;
 
@@ -21,9 +22,7 @@ export const About = () => {
       <section className="page-hero about-hero">
         <div>
           <div className="mono eyebrow lit">[ {t("about.eyebrow")} ]</div>
-          <h1>
-            {t("about.hero.headingStart")} <span className="lit">{t("about.hero.headingHighlight")}</span>
-          </h1>
+          <h1>{t("about.hero.heading")}</h1>
           <p className="lede">{t("about.hero.lede")}</p>
         </div>
         <div className="page-mark" aria-hidden="true">
@@ -31,38 +30,20 @@ export const About = () => {
         </div>
       </section>
 
-      <section className="section">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit">[ {t("about.mission.eyebrow")} ]</div>
-            <h2>{t("about.mission.heading")}</h2>
-          </div>
-        </div>
-        <div className="about-body">
-          <p>{t("about.mission.paragraph1")}</p>
-          <p>{t("about.mission.paragraph2")}</p>
-        </div>
-      </section>
+      <Block id="mission" label={t("about.mission.eyebrow")} heading={t("about.mission.heading")}>
+        <p>{t("about.mission.paragraph1")}</p>
+        <p>{t("about.mission.paragraph2")}</p>
+      </Block>
 
-      <section className="section">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit">[ {t("about.credentials.eyebrow")} ]</div>
-            <h2>{t("about.credentials.heading")}</h2>
-          </div>
-        </div>
+      <Block id="credentials" label={t("about.credentials.eyebrow")} heading={t("about.credentials.heading")}>
         <Credentials />
-      </section>
+      </Block>
 
-      <section className="section">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit">[ {t("about.footprint.eyebrow")} ]</div>
-            <h2>
-              {t("about.footprint.headingStart")} <span className="lit">{t("about.footprint.headingHighlight")}</span>
-            </h2>
-          </div>
-        </div>
+      <Block
+        id="footprint"
+        label={t("about.footprint.eyebrow")}
+        heading={`${t("about.footprint.headingStart")} ${t("about.footprint.headingHighlight")}`}
+      >
         <div className="locations three">
           {LOCATIONS.map((key) => (
             <div className="loc" key={key}>
@@ -71,7 +52,7 @@ export const About = () => {
             </div>
           ))}
         </div>
-      </section>
+      </Block>
     </main>
   );
 };

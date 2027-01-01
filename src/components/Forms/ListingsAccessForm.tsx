@@ -11,7 +11,7 @@ const ATTESTATION_VERSION = "2026-11-qp-v1";
  * endpoint when VITE_LISTINGS_ACCESS_URL is set (APPS-94), otherwise to the
  * same Web3Forms inbox as the contact form so requests are never lost.
  */
-export const ListingsAccessForm = ({ compact = false }: { compact?: boolean }) => {
+export const ListingsAccessForm = () => {
   const { t } = useTranslation();
   const [form, setForm] = useState({ email: "", firm: "", country: "", qualified: false });
   const [status, setStatus] = useState<Status>("idle");
@@ -69,7 +69,7 @@ export const ListingsAccessForm = ({ compact = false }: { compact?: boolean }) =
   };
 
   return (
-    <form className={`access-form${compact ? " is-compact" : ""}`} onSubmit={onSubmit} noValidate>
+    <form className="access-form" onSubmit={onSubmit} noValidate>
       <div className="access-fields">
         <div className="field">
           <label htmlFor="access-email">{t("listings.form.email")}</label>

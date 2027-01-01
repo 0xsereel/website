@@ -5,7 +5,6 @@ import { useGlobal } from "../../contexts/globals";
 import { useLang } from "../../i18n/LanguageProvider";
 import { stripLangPrefix } from "../../i18n/routes";
 import { BRAND_REVEAL_EVENT } from "../../utils/brandReveal";
-import { track } from "../../utils/track";
 import { NAV_LINKS } from "./navigationData";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { SolutionsMenu } from "./SolutionsMenu";
@@ -49,8 +48,7 @@ export const Header = () => {
                 key={link.key}
                 to={localize(link.href)}
                 className={({ isActive }) => `institutional-nav-trigger${isActive ? " active" : ""}`}
-                onClick={link.key === "issuers" ? () => track("issuer_cta_click", { from: "nav" }) : undefined}
-              >
+                              >
                 {t(`nav.${link.key}`)}
               </RouterNavLink>
             ))}
@@ -59,8 +57,8 @@ export const Header = () => {
         <div className="nav-actions">
           <LanguageSwitcher />
           <ThemeToggle className="header-theme-toggle" />
-          <Link className="institutional-nav-cta contact-btn" to={localize("/listings")}>
-            {t("nav.viewListings")}
+          <Link className="institutional-nav-cta contact-btn" to={localize("/contact")}>
+            {t("nav.talk")}
           </Link>
           <button
             onClick={() => setIsMobileMenuOpen(true)}
