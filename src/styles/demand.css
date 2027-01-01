@@ -571,10 +571,9 @@ body::before {
 
 .nav-menu { position: relative }
 .nav-menu ul {
-  position: absolute; top: 100%; left: 0; z-index: 70; display: none; list-style: none;
+  position: absolute; top: 100%; left: 0; z-index: 70; list-style: none;
   min-width: 260px; padding: 8px; background: var(--bg); border: 1px solid var(--rule-2); border-radius: 12px;
 }
-.nav-menu:hover ul, .nav-menu:focus-within ul { display: block }
 .nav-menu ul a { display: block; padding: 10px 12px; font-size: 14px; color: var(--ink) }
 .nav-menu ul a:hover, .nav-menu ul a.active { color: var(--accent) }
 
