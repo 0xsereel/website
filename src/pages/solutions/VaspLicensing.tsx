@@ -11,7 +11,7 @@ const AUDIENCE = [
   "You provide virtual asset services in or from Kenya, or plan to",
   "You intend to apply for a licence, or have already started",
   "You have a lawyer on the application, or will appoint one",
-  "You can fund the capital your licence category requires, and the work to get ready",
+  "You can fund the work to get ready. Most licence categories also require minimum paid-up and liquid capital, and the amount depends on the category",
 ];
 
 const DELIVERABLES = [
@@ -35,10 +35,11 @@ const DELIVERABLES = [
 const TECHNICAL_TOPICS = [
   "ICT systems and how they are run",
   "Cybersecurity",
-  "Custody and safeguarding of client assets",
-  "Anti-money laundering controls, transaction monitoring and the travel rule",
-  "Business continuity",
-  "Data protection and record keeping",
+  "Safeguarding of client assets, where you hold them",
+  "Anti-money laundering, counter terrorism and proliferation financing controls, including transaction monitoring",
+  "Business continuity and disaster recovery",
+  "Data protection",
+  "Record keeping",
 ];
 
 const STEPS = [
@@ -73,7 +74,7 @@ const ROLES = [
 const NOT_INCLUDED = [
   "Legal advice. Sereel does not give any.",
   "A promise of a licence or approval. The regulator decides.",
-  "The capital your firm needs to hold",
+  "Any capital your firm needs to hold",
   "Independent audits, penetration tests or certifications",
 ];
 
@@ -149,6 +150,10 @@ export const VaspLicensing = () => (
           </li>
         ))}
       </ul>
+      <p style={{ marginTop: 20 }}>
+        Your application also needs an independent information systems audit, including a vulnerability assessment and
+        penetration test. Sereel does not provide these.
+      </p>
     </section>
 
     <section className="section" aria-labelledby="steps-heading">
