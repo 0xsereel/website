@@ -569,7 +569,17 @@ body::before {
 /* ─── Nav, mobile menu, footer ─── */
 .institutional-links a.institutional-nav-trigger { display: inline-flex; align-items: center }
 
+.nav-menu { position: relative }
+.nav-menu ul {
+  position: absolute; top: 100%; left: 0; z-index: 70; display: none; list-style: none;
+  min-width: 260px; padding: 8px; background: var(--bg); border: 1px solid var(--rule-2); border-radius: 12px;
+}
+.nav-menu:hover ul, .nav-menu:focus-within ul { display: block }
+.nav-menu ul a { display: block; padding: 10px 12px; font-size: 14px; color: var(--ink) }
+.nav-menu ul a:hover, .nav-menu ul a.active { color: var(--accent) }
+
 .mobile-flat-links { display: grid; margin: 24px 0 }
+.mobile-flat-links > .mono { color: var(--muted); font-size: 11px; letter-spacing: 0.11em; text-transform: uppercase }
 .mobile-flat-links a {
   padding: 16px 0;
   border-bottom: 1px solid var(--rule);

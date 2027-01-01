@@ -9,6 +9,8 @@
     "changeLanguage": "Change language"
   },
   "nav": {
+    "solutions": "Solutions",
+    "vaspLicensing": "Kenya VASP licensing",
     "primary": "Primary navigation",
     "mobileLabel": "Sereel navigation",
     "about": "About",

@@ -6,7 +6,7 @@ import { useLang } from "../../i18n/LanguageProvider";
 import { stripLangPrefix } from "../../i18n/routes";
 import { BRAND_REVEAL_EVENT } from "../../utils/brandReveal";
 import { track } from "../../utils/track";
-import { NAV_LINKS } from "./navigationData";
+import { NAV_LINKS, SOLUTION_LINKS } from "./navigationData";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -42,6 +42,20 @@ export const Header = () => {
             </span>
           </Link>
           <div className="institutional-links" aria-label={t("nav.primary")}>
+            <div className="nav-menu">
+              <button type="button" className="institutional-nav-trigger" aria-haspopup="true">
+                {t("nav.solutions")}
+              </button>
+              <ul>
+                {SOLUTION_LINKS.map((link) => (
+                  <li key={link.key}>
+                    <RouterNavLink to={localize(link.href)} onClick={() => (document.activeElement as HTMLElement).blur()}>
+                      {t(`nav.${link.key}`)}
+                    </RouterNavLink>
+                  </li>
+                ))}
+              </ul>
+            </div>
             {NAV_LINKS.map((link) => (
               <RouterNavLink
                 key={link.key}
