@@ -10,7 +10,7 @@
   },
   "nav": {
     "solutions": "Solutions",
-    "vaspLicensing": "Licence VASP au Kenya",
+    "vaspLicensing": "Licence VASP",
     "primary": "Navigation principale",
     "mobileLabel": "Navigation Sereel",
     "about": "À propos",
@@ -495,7 +495,7 @@
   "contact": {
     "seo": {
       "title": "Contact",
-      "description": "Échangez avec l'équipe Sereel sur nos offres, Sereel Verified, une émission avec Sereel ou une licence VASP. Bureaux à Chicago, Nairobi et Kigali."
+      "description": "Échangez avec l'équipe Sereel sur nos offres, Sereel Verified, une émission avec Sereel ou une aide pour votre licence VASP. Bureaux à Chicago, Nairobi et Kigali."
     },
     "eyebrow": "Contact",
     "hero": {
