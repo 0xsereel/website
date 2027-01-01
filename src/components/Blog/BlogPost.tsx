@@ -28,7 +28,7 @@ export const BlogPost = () => {
         <SEO title="Article Not Found" noIndex />
         <p className="mono" style={{ fontSize: 24 }}>Blog not found</p>
         <Link className="pill" to="/blog" style={{ marginTop: 24 }}>
-          <span className="dot"></span>Back to Journal
+          <span className="dot"></span>Back to Blog
         </Link>
       </main>
     );
@@ -57,7 +57,7 @@ export const BlogPost = () => {
           article: {
             publishedTime,
             author: blog.author,
-            section: "Journal",
+            section: "Blog",
             tags: blog.tags,
           },
         }}
@@ -65,14 +65,14 @@ export const BlogPost = () => {
           generateArticleSchema(blog),
           generateBreadcrumbSchema([
             { name: "Home", url: "/" },
-            { name: "Journal", url: "/blog" },
+            { name: "Blog", url: "/blog" },
             { name: blog.title, url: getBlogPath(blog) },
           ]),
         ]}
       />
 
       <section className="page-hero">
-        <div className="mono eyebrow lit">Journal</div>
+        <div className="mono eyebrow lit">Blog</div>
         <h1>{blog.title}</h1>
         <p className="lede" style={{ marginTop: 16 }}>
           <span className="mono">{blog.date}</span>
@@ -164,7 +164,7 @@ export const BlogPost = () => {
 
         <div style={{ marginTop: 48 }}>
           <Link className="pill" to="/blog">
-            <span className="dot"></span>Back to Journal
+            <span className="dot"></span>Back to Blog
           </Link>
         </div>
       </section>

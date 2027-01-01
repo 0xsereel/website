@@ -11,12 +11,14 @@ import {
   useSpring,
   useTransform,
 } from "framer-motion";
-import { ArrowDown } from "lucide-react";
+import { ArrowDown, ArrowRight } from "lucide-react";
 import { useLang } from "../../i18n/LanguageProvider";
 import { useMediaQuery, useViewport } from "../../hooks/useViewport";
+import { track } from "../../utils/track";
 import { emitBrandReveal } from "../../utils/brandReveal";
 import { SereelMark } from "../Brand/SereelMark";
-import { CheckPanel, EncryptPanel, IssuePanel } from "./StoryPanels";
+import { SOLUTION_LINKS } from "../Header/navigationData";
+import { ProductPanel } from "./StoryPanels";
 
 /*
  * Scroll map for the animated story (fractions of the section's scroll).
@@ -36,6 +38,9 @@ const FLY_END = 0.97;
 const SMOOTHING = { stiffness: 55, damping: 20, mass: 0.6, restDelta: 0.0005 };
 const EASE = { ease: easeInOut };
 
+/** The first screen is on hold, so its links keep the order they had. */
+const HERO_LINKS = [...SOLUTION_LINKS].reverse();
+
 const HeroCopy = () => {
   const { t } = useTranslation();
   const { localize } = useLang();
@@ -43,12 +48,21 @@ const HeroCopy = () => {
     <div className="story-hero-copy">
       <h1 id="home-hero-title">{t("home.hero.title")}</h1>
       <p className="hero-subhead">{t("home.hero.subhead")}</p>
+      <nav aria-label={t("home.hero.buyers.label")}>
+        <ul className="buyer-links">
+          {HERO_LINKS.map((link) => (
+            <li key={link.key}>
+              <Link to={localize(link.href)} onClick={link.key === "issuers" ? () => track("issuer_cta_click", { from: "hero" }) : undefined}>
+                {t(`home.hero.buyers.${link.key}`)}
+                <ArrowRight size={18} aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
       <div className="hero-actions">
         <Link className="market-cta primary" to={localize("/contact")}>
           {t("home.hero.talk")}
-        </Link>
-        <Link className="market-cta secondary" to={localize("/listings")}>
-          {t("home.hero.viewListings")}
         </Link>
       </div>
     </div>
@@ -173,15 +187,11 @@ const AnimatedStory = () => {
           <SereelMark highlight={[petalTop, petalLeft, petalRight]} glow={false} />
         </motion.div>
 
-        <StoryPanel progress={progress} range={STAGES[0]}>
-          <EncryptPanel />
-        </StoryPanel>
-        <StoryPanel progress={progress} range={STAGES[1]}>
-          <CheckPanel />
-        </StoryPanel>
-        <StoryPanel progress={progress} range={STAGES[2]}>
-          <IssuePanel />
-        </StoryPanel>
+        {SOLUTION_LINKS.map((product, index) => (
+          <StoryPanel key={product.key} progress={progress} range={STAGES[index]}>
+            <ProductPanel product={product} />
+          </StoryPanel>
+        ))}
       </div>
     </section>
   );
@@ -193,10 +203,10 @@ const StaticStory = () => {
     emitBrandReveal(1);
   }, []);
 
-  const blocks = [
-    { key: "encrypt", rotation: 90, highlight: [1, 0, 0] as [number, number, number], panel: <EncryptPanel /> },
-    { key: "check", rotation: 210, highlight: [0, 1, 0] as [number, number, number], panel: <CheckPanel /> },
-    { key: "issue", rotation: 330, highlight: [0, 0, 1] as [number, number, number], panel: <IssuePanel /> },
+  const petals = [
+    { rotation: 90, highlight: [1, 0, 0] as [number, number, number] },
+    { rotation: 210, highlight: [0, 1, 0] as [number, number, number] },
+    { rotation: 330, highlight: [0, 0, 1] as [number, number, number] },
   ];
 
   return (
@@ -208,12 +218,12 @@ const StaticStory = () => {
         </div>
       </section>
       <section className="story-static wrap">
-        {blocks.map((block) => (
-          <div className="story-static-block" key={block.key}>
-            <div className="story-static-glyph" style={{ transform: `rotate(${block.rotation}deg)` }}>
-              <SereelMark highlight={block.highlight} glow={false} />
+        {SOLUTION_LINKS.map((product, index) => (
+          <div className="story-static-block" key={product.key}>
+            <div className="story-static-glyph" style={{ transform: `rotate(${petals[index].rotation}deg)` }}>
+              <SereelMark highlight={petals[index].highlight} glow={false} />
             </div>
-            {block.panel}
+            <ProductPanel product={product} />
           </div>
         ))}
       </section>

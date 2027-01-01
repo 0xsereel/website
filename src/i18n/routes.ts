@@ -11,6 +11,8 @@ export const TRANSLATED_PATHS: readonly string[] = [
   "/",
   "/listings",
   "/issuers",
+  "/solutions/custody",
+  "/solutions/vasp-licensing",
   "/about",
   "/contact",
   "/faq",

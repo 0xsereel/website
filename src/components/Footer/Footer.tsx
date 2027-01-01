@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useLang } from "../../i18n/LanguageProvider";
 import { track } from "../../utils/track";
+import { SOLUTION_LINKS } from "../Header/navigationData";
 
 type FooterLink = { label: string; to?: string; href?: string };
 type FooterGroup = { title: string; links: FooterLink[] };
@@ -12,10 +13,10 @@ export const Footer = () => {
 
   const groups: FooterGroup[] = [
     {
-      title: t("footer.groups.sereel.title"),
+      title: t("footer.groups.solutions.title"),
       links: [
-        { label: t("nav.issuers"), to: "/issuers" },
-        { label: t("nav.viewListings"), to: "/listings" },
+        ...SOLUTION_LINKS.map((link) => ({ label: t(`nav.${link.key}`), to: link.href })),
+        { label: t("nav.listings"), to: "/listings" },
       ],
     },
     {

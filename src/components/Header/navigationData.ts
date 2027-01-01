@@ -1,14 +1,17 @@
 export type NavLink = {
-  key: "issuers" | "about" | "contact";
+  key: "about" | "listings";
   href: string;
 };
 
-/** Pages listed under the Solutions menu. Labels come from nav.<key>. */
-export const SOLUTION_LINKS = [{ key: "vaspLicensing", href: "/solutions/vasp-licensing" }] as const;
+/** The three products, listed under the Solutions menu and on the home page. Labels come from nav.<key>. */
+export const SOLUTION_LINKS = [
+  { key: "vaspLicensing", href: "/solutions/vasp-licensing" },
+  { key: "issuers", href: "/issuers" },
+  { key: "custody", href: "/solutions/custody" },
+] as const;
 
 /** Primary navigation. Labels come from nav.<key> in the locale files. */
 export const NAV_LINKS: NavLink[] = [
-  { key: "issuers", href: "/issuers" },
   { key: "about", href: "/about" },
-  { key: "contact", href: "/contact" },
+  { key: "listings", href: "/listings" },
 ];

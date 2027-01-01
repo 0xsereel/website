@@ -4,7 +4,6 @@ import { ArrowUpRight } from "lucide-react";
 const CREDENTIALS: { key: string; href?: string }[] = [
   { key: "cmta", href: "https://cmta.ch/certification/recognized-experts" },
   { key: "canton" },
-  { key: "vacc" },
 ];
 
 /** Shared credentials list, used by About and Issuers. Copy lives under about.credentials.* — not duplicated per page. */

@@ -1,53 +1,11 @@
 import { useEffect } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import {
-  Check,
-  ClipboardList,
-  Building2,
-  PlugZap,
-  FileSignature,
-  ListChecks,
-  BarChart3,
-  ShieldCheck,
-  BadgeCheck,
-  BookOpenCheck,
-  Timer,
-  FileCheck2,
-  UserCheck,
-  FileLock2,
-  Fingerprint,
-  Users,
-} from "lucide-react";
 import { SEO, generateServiceSchema } from "../../components/SEO";
 import { useLang } from "../../i18n/LanguageProvider";
-import { ReportingFlow } from "../../components/Verified/ReportingFlow";
 import { Credentials } from "../../components/Credentials/Credentials";
 import { IssuerIntakeForm } from "../../components/Forms/IssuerIntakeForm";
-
-const PROCESS_STEPS = [
-  { key: "intake", icon: ClipboardList },
-  { key: "structure", icon: Building2 },
-  { key: "connect", icon: PlugZap },
-  { key: "issue", icon: FileSignature },
-  { key: "list", icon: ListChecks },
-  { key: "report", icon: BarChart3 },
-] as const;
-
-const SECURITY_ITEMS = [
-  { key: "encrypt", icon: FileLock2 },
-  { key: "sign", icon: Fingerprint },
-  { key: "approvals", icon: Users },
-] as const;
-
-const ISSUER_BENEFITS = [
-  { key: "eligibility", icon: ShieldCheck },
-  { key: "reporting", icon: BadgeCheck },
-  { key: "register", icon: BookOpenCheck },
-  { key: "settlement", icon: Timer },
-  { key: "compliance", icon: FileCheck2 },
-  { key: "distribution", icon: UserCheck },
-] as const;
+import { Block, Entries, PageHero, Paragraphs, Steps, type Entry } from "../../components/Page/PageBlocks";
 
 /**
  * Layout.tsx resets scroll to top on every pathname change via
@@ -56,23 +14,22 @@ const ISSUER_BENEFITS = [
  * reset and wins — no edit to shared Layout.tsx needed.
  */
 const useHashScrollAndFocus = () => {
-  const { hash } = useLocation();
+  const { hash, key } = useLocation();
   useEffect(() => {
     if (!hash) return;
     const target = document.getElementById(hash.slice(1));
     if (!target) return;
-    target.scrollIntoView({ behavior: "smooth", block: "start" });
-    target.focus();
-  }, [hash]);
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+    target.focus({ preventScroll: true });
+  }, [hash, key]);
 };
 
 export const Issuers = () => {
   const { t } = useTranslation();
   const { localize } = useLang();
   useHashScrollAndFocus();
-  const youBring = t("issuers.roles.youBring.items", { returnObjects: true }) as string[];
-  const sereelRuns = t("issuers.roles.sereelRuns.items", { returnObjects: true }) as string[];
-  const readinessItems = t("issuers.readiness.items", { returnObjects: true }) as string[];
+  const list = <T,>(key: string) => t(key, { returnObjects: true }) as T[];
 
   return (
     <main className="wrap inner-page">
@@ -85,154 +42,52 @@ export const Issuers = () => {
           generateServiceSchema({
             name: t("issuers.seo.title"),
             description: t("issuers.seo.description"),
+            serviceType: "Fund tokenisation",
           }),
         ]}
       />
-      <section className="page-hero">
-        <div className="mono eyebrow lit">[ {t("issuers.eyebrow")} ]</div>
-        <h1>{t("issuers.hero.heading")}</h1>
-        <p className="lede">{t("issuers.hero.lede")}</p>
-        <div className="hero-actions">
-          <Link className="market-cta primary" to={localize("/issuers#start")}>
-            {t("issuers.hero.ctaPrimary")}
-          </Link>
-          <Link className="market-cta secondary" to={localize("/issuers#verified")}>
-            {t("issuers.hero.ctaSecondary")}
-          </Link>
+      <PageHero
+        heading={t("issuers.hero.heading")}
+        body={t("issuers.hero.body")}
+        cta={t("issuers.hero.cta")}
+        to="/issuers#start"
+      >
+        <div className="signer-media">
+          <img src="/images/Hero/tokenization-details.webp" width={770} height={428} alt={t("issuers.hero.alt")} />
         </div>
-      </section>
+      </PageHero>
 
-      <section className="section" id="security" aria-labelledby="security-heading">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit">[ {t("issuers.security.eyebrow")} ]</div>
-            <h2 id="security-heading">{t("issuers.security.heading")}</h2>
-          </div>
-        </div>
-        <ul className="benefit-grid">
-          {SECURITY_ITEMS.map(({ key, icon: Icon }) => (
-            <li key={key} className="benefit-tile">
-              <span className="benefit-icon">
-                <Icon size={22} strokeWidth={1.6} aria-hidden="true" />
-              </span>
-              <strong>{t(`issuers.security.items.${key}.title`)}</strong>
-              <small>{t(`issuers.security.items.${key}.body`)}</small>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <Block id="audience" heading={t("issuers.audience.heading")}>
+        <Paragraphs items={list<string>("issuers.audience.paragraphs")} />
+      </Block>
 
-      <section className="section" id="roles" aria-labelledby="roles-heading">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit">[ {t("issuers.roles.eyebrow")} ]</div>
-            <h2 id="roles-heading">{t("issuers.roles.heading")}</h2>
-          </div>
-        </div>
-        <div className="means-grid">
-          <div>
-            <h3>{t("issuers.roles.youBring.heading")}</h3>
-            <ul className="means-list">
-              {youBring.map((item) => (
-                <li key={item}>
-                  <Check size={16} aria-hidden="true" /> {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h3>{t("issuers.roles.sereelRuns.heading")}</h3>
-            <ul className="means-list">
-              {sereelRuns.map((item) => (
-                <li key={item}>
-                  <Check size={16} aria-hidden="true" /> {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
+      <Block id="problem" heading={t("issuers.problem.heading")}>
+        <Paragraphs items={list<string>("issuers.problem.paragraphs")} />
+      </Block>
 
-      <section className="section" id="process" aria-labelledby="process-heading">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit">[ {t("issuers.process.eyebrow")} ]</div>
-            <h2 id="process-heading">{t("issuers.process.heading")}</h2>
-          </div>
-        </div>
-        <ol className="access-steps">
-          {PROCESS_STEPS.map(({ key, icon: Icon }, index) => (
-            <li key={key}>
-              <span className="access-step-icon">
-                <Icon size={20} strokeWidth={1.7} aria-hidden="true" />
-              </span>
-              <span className="mono" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-              <strong>{t(`issuers.process.steps.${key}.title`)}</strong>
-              <small>{t(`issuers.process.steps.${key}.body`)}</small>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <Block id="get" heading={t("issuers.get.heading")}>
+        <Entries items={list<Entry>("issuers.get.items")} />
+      </Block>
 
-      <section className="section" id="automation" aria-labelledby="automation-heading">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit">[ {t("issuers.automation.eyebrow")} ]</div>
-            <h2 id="automation-heading">{t("issuers.automation.heading")}</h2>
-          </div>
-        </div>
-        <ul className="benefit-grid">
-          {ISSUER_BENEFITS.map(({ key, icon: Icon }) => (
-            <li key={key} className="benefit-tile">
-              <span className="benefit-icon">
-                <Icon size={22} strokeWidth={1.6} aria-hidden="true" />
-              </span>
-              <strong>{t(`issuers.automation.items.${key}.title`)}</strong>
-              <small>{t(`issuers.automation.items.${key}.body`)}</small>
-            </li>
-          ))}
-        </ul>
-      </section>
+      <Block id="steps" heading={t("issuers.steps.heading")}>
+        <Steps items={list<string>("issuers.steps.items")} />
+      </Block>
 
-      <section className="section" id="verified" aria-labelledby="verified-heading">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit" id="verified-heading">[ {t("issuers.verified.eyebrow")} ]</div>
-          </div>
-        </div>
-        <ReportingFlow />
-        <p style={{ marginTop: 32 }}>{t("issuers.verified.body")}</p>
-      </section>
+      <Block id="roles" heading={t("issuers.roles.heading")}>
+        <Paragraphs items={list<string>("issuers.roles.paragraphs")} />
+      </Block>
 
-      <section className="section" id="readiness" aria-labelledby="readiness-heading">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit">[ {t("issuers.readiness.eyebrow")} ]</div>
-            <h2 id="readiness-heading">{t("issuers.readiness.heading")}</h2>
-          </div>
-        </div>
-        <ul className="means-list">
-          {readinessItems.map((item) => (
-            <li key={item}>
-              <Check size={16} aria-hidden="true" /> {item}
-            </li>
-          ))}
-        </ul>
-        <p style={{ marginTop: 32 }}>{t("issuers.readiness.footnote")}</p>
-      </section>
-
-      <section className="section" id="credentials" aria-labelledby="credentials-heading">
-        <div className="sec-head">
-          <div>
-            <div className="mono eyebrow lit">[ {t("issuers.credentials.eyebrow")} ]</div>
-            <h2 id="credentials-heading">{t("issuers.credentials.heading")}</h2>
-          </div>
-        </div>
+      <Block id="credentials" heading={t("issuers.credentials.heading")}>
         <Credentials />
-      </section>
+      </Block>
 
-      <section className="section" id="start">
-        <IssuerIntakeForm />
+      <section className="block" id="start" tabIndex={-1} aria-labelledby="start-heading">
+        <header>
+          <h2 id="start-heading">{t("issuers.formHeading")}</h2>
+        </header>
+        <div className="block-body">
+          <IssuerIntakeForm />
+        </div>
       </section>
     </main>
   );

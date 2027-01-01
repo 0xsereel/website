@@ -1,3 +1,6 @@
+export const BLOG_DESCRIPTION =
+  'Articles from the Sereel team on the regulation of digital assets, the technology we use to issue and sign them, and the markets that we follow.';
+
 export const SITE_CONFIG = {
   name: 'Sereel',
   // Canonical host. Apex + http variants 301 to this host via vercel.json —
@@ -5,25 +8,19 @@ export const SITE_CONFIG = {
   url: 'https://www.sereel.com',
   // Keep these identical to the static tags in index.html — crawlers that do
   // not execute JS see index.html, JS-rendering crawlers see these.
-  defaultTitle: 'Sereel | Post-quantum security for fund managers',
-  defaultDescription: 'Sereel gives fund managers post-quantum encryption and hardware signing for investor data and NAVs, then distributes their funds to a global allocator network.',
+  defaultTitle: 'Sereel | Technical work for regulated digital assets',
+  defaultDescription: 'Sereel writes the technical half of licence applications, sets up funds and notes as tokens, and builds wallets that need several people to approve.',
   defaultKeywords: [
-    'post-quantum security',
-    'post-quantum encryption',
+    'virtual asset licence application',
+    'VASP gap assessment',
+    'fund tokenisation',
+    'tokenised securities',
+    'ERC-3643',
+    'CMTAT',
+    'digital asset custody',
+    'multi-signature wallets',
+    'post-quantum signing',
     'hardware signer',
-    'real-economy issuance',
-    'verifiable NAV',
-    'private credit notes',
-    'venture capital SPV',
-    'fixed income notes',
-    'project finance bonds',
-    'tokenized securities',
-    'Sereel Verified',
-    'trustee signed NAV',
-    'qualified purchaser listings',
-    'CMTA tokenization',
-    'Kenya capital markets',
-    'Rwanda capital markets',
   ],
   author: 'Sereel',
   social: {
@@ -39,7 +36,7 @@ export const DEFAULT_OG_CONFIG = {
   image: {
     // Social scrapers do not support SVG og:images — must stay a raster 1200x630.
     url: '/images/Hero/og-preview.png',
-    alt: 'Sereel — verifiable, real-economy issuance',
+    alt: 'The Sereel logo',
     width: 1200,
     height: 630,
     type: 'image/png',
@@ -320,7 +317,7 @@ export function generateBlogListingSchema(articles: BlogArticleData[]) {
     '@context': 'https://schema.org',
     '@type': 'Blog',
     name: `${SITE_CONFIG.name} Blog`,
-    description: 'Insights from the forefront of institutional blockchain adoption, RWA tokenization, and DeFi innovation.',
+    description: BLOG_DESCRIPTION,
     url: `${SITE_CONFIG.url}/blog`,
     publisher: {
       '@type': 'Organization',

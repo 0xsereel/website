@@ -8,6 +8,7 @@ import { Blog } from "../pages/Blog/Blog";
 import { SingleBlog } from "../pages/Blog/SingleBlog";
 import { Listings } from "../pages/Listings/Listings";
 import { Issuers } from "../pages/Issuers/Issuers";
+import { Custody } from "../pages/solutions/Custody";
 import { VaspLicensing } from "../pages/solutions/VaspLicensing";
 import { Terms } from "../pages/Terms/Terms";
 import { PrivacyPolicy } from "../pages/PrivacyPolicy/PrivacyPolicy";
@@ -26,6 +27,7 @@ const AppRoutes = () => {
             <Route path="/" element={<Home />} />
             <Route path="/listings" element={<Listings />} />
             <Route path="/issuers" element={<Issuers />} />
+            <Route path="/solutions/custody" element={<Custody />} />
             <Route path="/solutions/vasp-licensing" element={<VaspLicensing />} />
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
@@ -40,6 +42,8 @@ const AppRoutes = () => {
             <Route path="/fr" element={<Home />} />
             <Route path="/fr/listings" element={<Listings />} />
             <Route path="/fr/issuers" element={<Issuers />} />
+            <Route path="/fr/solutions/custody" element={<Custody />} />
+            <Route path="/fr/solutions/vasp-licensing" element={<VaspLicensing />} />
             <Route path="/fr/about" element={<About />} />
             <Route path="/fr/contact" element={<Contact />} />
             <Route path="/fr/faq" element={<FAQ />} />
