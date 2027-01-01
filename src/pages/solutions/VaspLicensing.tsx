@@ -200,6 +200,24 @@ export const VaspLicensing = () => (
       </div>
     </section>
 
+    <section className="section" aria-labelledby="nyansa-heading">
+      <div className="sec-head">
+        <div>
+          <div className="mono eyebrow lit">[ Nyansa ]</div>
+          <h2 id="nyansa-heading">Sereel's compliance engineer</h2>
+        </div>
+      </div>
+      <p>
+        Nyansa is Sereel's compliance engineer for different VASP jurisdictions. Kenya is first. South Africa, Nigeria,
+        Ghana and Rwanda are in preparation.
+      </p>
+      <div className="hero-actions">
+        <a className="market-cta secondary" href="https://nyansa.sereel.com">
+          Visit the Nyansa site
+        </a>
+      </div>
+    </section>
+
     <section className="section" aria-labelledby="not-heading">
       <div className="sec-head">
         <div>
