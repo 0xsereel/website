@@ -7,14 +7,12 @@ import { useLang } from "../../i18n/LanguageProvider";
 export type Entry = { title: string; body: string };
 
 export const PageHero = ({
-  label,
   heading,
   body,
   cta,
   to,
   children,
 }: {
-  label: string;
   heading: string;
   body: string;
   cta: string;
@@ -25,7 +23,6 @@ export const PageHero = ({
   return (
     <section className={`page-hero solution-hero${children ? " has-media" : ""}`}>
       <div>
-        <div className="mono eyebrow lit">{label}</div>
         <h1>{heading}</h1>
         <p className="lede">{body}</p>
         <div className="hero-actions">
@@ -41,18 +38,15 @@ export const PageHero = ({
 
 export const Block = ({
   id,
-  label,
   heading,
   children,
 }: {
   id: string;
-  label?: string;
   heading: string;
   children?: ReactNode;
 }) => (
   <section className="block" id={id} aria-labelledby={`${id}-heading`}>
     <header>
-      {label && <div className="mono eyebrow lit">{label}</div>}
       <h2 id={`${id}-heading`}>{heading}</h2>
     </header>
     <div className="block-body">{children}</div>
@@ -78,12 +72,14 @@ export const Entries = ({ items }: { items: Entry[] }) => (
   </ul>
 );
 
-export const Steps = ({ items }: { items: Entry[] }) => (
+export const Paragraphs = ({ items }: { items: string[] }) =>
+  items.map((text) => <p key={text}>{text}</p>);
+
+export const Steps = ({ items }: { items: string[] }) => (
   <ol className="step-list">
-    {items.map(({ title, body }) => (
-      <li key={title}>
-        <h3>{title}</h3>
-        <p>{body}</p>
+    {items.map((item) => (
+      <li key={item}>
+        <p>{item}</p>
       </li>
     ))}
   </ol>

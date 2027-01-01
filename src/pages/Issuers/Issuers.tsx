@@ -5,7 +5,7 @@ import { SEO, generateServiceSchema } from "../../components/SEO";
 import { useLang } from "../../i18n/LanguageProvider";
 import { Credentials } from "../../components/Credentials/Credentials";
 import { IssuerIntakeForm } from "../../components/Forms/IssuerIntakeForm";
-import { Block, Entries, Lines, PageHero, Steps, type Entry } from "../../components/Page/PageBlocks";
+import { Block, Entries, PageHero, Paragraphs, Steps, type Entry } from "../../components/Page/PageBlocks";
 
 /**
  * Layout.tsx resets scroll to top on every pathname change via
@@ -47,7 +47,6 @@ export const Issuers = () => {
         ]}
       />
       <PageHero
-        label={t("issuers.hero.label")}
         heading={t("issuers.hero.heading")}
         body={t("issuers.hero.body")}
         cta={t("issuers.hero.cta")}
@@ -58,27 +57,24 @@ export const Issuers = () => {
         </div>
       </PageHero>
 
-      <Block id="audience" label={t("issuers.audience.label")} heading={t("issuers.audience.heading")}>
-        <Lines items={list<string>("issuers.audience.items")} />
+      <Block id="audience" heading={t("issuers.audience.heading")}>
+        <Paragraphs items={list<string>("issuers.audience.paragraphs")} />
       </Block>
 
-      <Block id="problem" label={t("issuers.problem.label")} heading={t("issuers.problem.heading")}>
-        {list<string>("issuers.problem.paragraphs").map((text) => (
-          <p key={text}>{text}</p>
-        ))}
+      <Block id="problem" heading={t("issuers.problem.heading")}>
+        <Paragraphs items={list<string>("issuers.problem.paragraphs")} />
       </Block>
 
-      <Block id="get" label={t("issuers.get.label")} heading={t("issuers.get.heading")}>
+      <Block id="get" heading={t("issuers.get.heading")}>
         <Entries items={list<Entry>("issuers.get.items")} />
       </Block>
 
-      <Block id="steps" label={t("issuers.steps.label")} heading={t("issuers.steps.heading")}>
-        <Steps items={list<Entry>("issuers.steps.items")} />
+      <Block id="steps" heading={t("issuers.steps.heading")}>
+        <Steps items={list<string>("issuers.steps.items")} />
       </Block>
 
-      <Block id="roles" heading={t("issuers.roles.label")}>
-        <Entries items={list<Entry>("issuers.roles.columns")} />
-        <p>{t("issuers.roles.note")}</p>
+      <Block id="roles" heading={t("issuers.roles.heading")}>
+        <Paragraphs items={list<string>("issuers.roles.paragraphs")} />
       </Block>
 
       <Block id="credentials" heading={t("issuers.credentials.heading")}>

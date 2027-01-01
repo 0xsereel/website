@@ -10,7 +10,7 @@
   },
   "nav": {
     "solutions": "Solutions",
-    "vaspLicensing": "Licence VASP au Kenya",
+    "vaspLicensing": "Agrément et conformité",
     "primary": "Navigation principale",
     "mobileLabel": "Navigation Sereel",
     "about": "À propos",
@@ -21,7 +21,7 @@
     "talk": "Nous contacter"
   },
   "footer": {
-    "tagline": "Conservation post-quantique, tokenisation et aide à l'agrément pour les institutions.",
+    "tagline": "Nous prenons en charge le travail technique de vos actifs numériques réglementés.",
     "copyright": "© 2027 Sereel Technologies, Inc. Tous droits réservés.",
     "notice": "Les informations de ce site sont fournies à titre général et ne constituent ni une offre de vente ni une sollicitation d'offre d'achat de titres. Les offres sont réservées aux investisseurs éligibles, sur la base de leur documentation d'offre, et ne sont pas disponibles dans toutes les juridictions.",
     "groups": {
@@ -44,15 +44,15 @@
     "seo": {
       "title": "Page introuvable"
     },
-    "heading": "Page introuvable.",
-    "body": "La page que vous recherchez n'existe pas ou a été déplacée.",
-    "backHome": "Retour à l'accueil",
-    "readJournal": "Lire le Journal"
+    "heading": "Nous n'avons pas trouvé cette page",
+    "body": "Elle a peut-être changé d'adresse, ou l'adresse contient une erreur.",
+    "backHome": "Aller à l'accueil",
+    "readBlog": "Lire le blog (en anglais)"
   },
   "home": {
     "seo": {
-      "title": "Conservation post-quantique et tokenisation pour les institutions",
-      "description": "Sereel propose la conservation avec signataire post-quantique, la tokenisation de fonds et l'aide à l'agrément pour les entreprises qui s'implantent au Kenya."
+      "title": "Le travail technique des actifs numériques",
+      "description": "Sereel rédige la partie technique des demandes de licence, met en place fonds et titres de dette sous forme de tokens et crée des portefeuilles sécurisés."
     },
     "hero": {
       "title": "La sécurité post-quantique pour ceux qui conservent ou émettent des actifs numériques",
@@ -67,51 +67,36 @@
       "scroll": "Faites défiler"
     },
     "story": {
-      "custody": {
-        "eyebrow": "Conservation",
-        "heading": "Conservez davantage pour vos clients, avec un plan face à l'ordinateur quantique",
-        "body": "Plusieurs personnes valident chaque transaction. Vos approbateurs peuvent aussi tester avec nous notre signataire matériel post-quantique.",
-        "facts": [
-          "Vous choisissez combien de personnes doivent valider.",
-          "Bitcoin, réseaux EVM, Solana, Stellar et IOTA."
-        ],
-        "link": "Voir la conservation"
+      "vaspLicensing": {
+        "heading": "Agrément",
+        "body": "Vos avocats rédigent la partie juridique de la demande et nous rédigeons la partie technique. Nous commençons par une analyse d'écarts, c'est-à-dire une liste écrite de ce qui manque. Nous développons aussi Nyansa, notre ingénieur conformité, un logiciel pour les entreprises d'actifs virtuels.",
+        "link": "Comment se passe l'agrément"
       },
       "issuers": {
-        "eyebrow": "Tokenisation",
-        "heading": "Facilitez l'entrée dans votre fonds, et la sortie",
-        "body": "Nous émettons vos parts ou vos titres de dette sous forme de tokens, et gérons souscriptions, rachats et registre des investisseurs dans un seul système.",
-        "facts": [
-          "Vous gardez le fonds et la relation avec les investisseurs.",
-          "Fondé sur les standards ERC-3643 et CMTAT."
-        ],
-        "link": "Voir la tokenisation"
+        "heading": "Émission",
+        "body": "Nous mettons en place vos parts de fonds ou vos titres de dette sous forme de tokens. Vous restez l'émetteur et gardez vos investisseurs, et vous pouvez limiter qui a le droit de détenir les tokens.",
+        "link": "Comment se passe l'émission"
       },
-      "vaspLicensing": {
-        "eyebrow": "Agrément",
-        "heading": "Préparez votre demande de licence VASP au Kenya",
-        "body": "Nous repérons ce qui manque, puis préparons la partie technique avec vos avocats.",
-        "facts": [
-          "Tout commence par une analyse d'écarts écrite.",
-          "Votre entreprise dépose la demande et le régulateur décide."
-        ],
-        "link": "Voir l'agrément"
+      "custody": {
+        "heading": "Signature",
+        "body": "Vous décidez combien de personnes doivent approuver chaque transaction, et elles peuvent tester notre signataire post-quantique, un petit appareil avec un capteur d'empreinte. Si vous avez déjà votre licence, vous pouvez commencer ici.",
+        "link": "Comment se passe la signature"
       }
     },
     "signer": {
-      "heading": "Le signataire Sereel",
-      "body": "Le signataire garde les clés de signature sur un appareil séparé, hors des ordinateurs de votre équipe. Chaque approbateur confirme avec son empreinte digitale. C'est une première version fonctionnelle, et nous cherchons des institutions pour la tester avec nous.",
+      "heading": "Voici notre signataire",
+      "body": "Il garde la clé de signature sur un appareil séparé, et la personne qui approuve confirme avec son empreinte. Nous avons aujourd'hui une première version qui fonctionne. Nous aimerions la tester avec quelques institutions, et nous vous dirons ce qu'elle ne sait pas encore faire.",
       "cta": "Demander un pilote",
-      "alt": "Le signataire Sereel, un boîtier noir arrondi avec un capteur d'empreinte cerclé de vert"
+      "alt": "Le signataire Sereel, un boîtier noir arrondi avec un cercle vert autour du capteur d'empreinte"
     },
     "credentials": {
       "heading": "Références"
     },
     "closing": {
-      "heading": "Vous hésitez ?",
-      "body": "Dites-nous ce que vous conservez, ce que vous voulez émettre ou où vous voulez opérer. Nous répondons sous un jour ouvré.",
+      "heading": "Dites-nous sur quoi vous travaillez",
+      "body": "Écrivez-nous même si vous ne savez pas encore ce qu'il vous faut. Nous répondons sous un jour ouvré.",
       "cta": "Nous contacter",
-      "investors": "Vous souhaitez investir ? Les offres sont ouvertes aux investisseurs qualifiés après examen."
+      "investors": "Vous souhaitez investir ? Voir les offres"
     }
   },
   "verticals": {
@@ -132,127 +117,92 @@
   },
   "listings": {
     "seo": {
-      "title": "Voir les offres",
-      "description": "Les offres Sereel sont ouvertes aux investisseurs qualifiés. Demandez un accès, nous examinerons votre demande et vous répondrons par e-mail."
+      "title": "Offres pour investisseurs qualifiés",
+      "description": "Nos offres sont ouvertes aux investisseurs qualifiés. Dites-nous qui vous êtes, et nous vous répondrons par e-mail après examen de votre demande."
     },
-    "eyebrow": "Offres",
-    "heading": "Voir les offres.",
-    "lede": "Les offres sont ouvertes aux investisseurs qualifiés après un bref examen par notre équipe.",
-    "steps": {
-      "request": {
-        "title": "Demander un accès",
-        "line": "Indiquez votre e-mail professionnel, votre société et votre pays."
-      },
-      "review": {
-        "title": "Nous l'examinons",
-        "line": "Notre équipe confirme votre éligibilité."
-      },
-      "access": {
-        "title": "Connexion",
-        "line": "Vous recevez une invitation pour consulter les offres."
-      }
-    },
+    "heading": "Demandez à voir nos offres",
+    "lede": "Nous montrons nos offres uniquement aux investisseurs qualifiés. Nous vérifions donc chaque demande avant de vous y donner accès.",
+    "steps": [
+      "Envoyez-nous votre e-mail professionnel, votre société et votre pays avec le formulaire ci-dessous.",
+      "Une personne de notre équipe vérifie si vous êtes éligible.",
+      "Nous vous répondons par e-mail et, si vous êtes éligible, nous vous indiquons la suite."
+    ],
     "form": {
       "email": "E-mail professionnel",
       "firm": "Société",
       "country": "Pays",
       "attestation": "Je confirme être un investisseur qualifié (qualified purchaser), ou agir pour le compte de l'un d'eux.",
       "submit": "Demander un accès",
-      "sending": "Envoi…",
-      "success": "Merci. Nous examinerons votre demande et vous répondrons par e-mail.",
+      "sending": "Envoi en cours",
+      "success": "Merci, nous avons bien reçu votre demande. Nous allons l'examiner et vous répondre par e-mail.",
       "notice": "Demander un accès ne constitue pas une offre d'achat ou de vente de titres.",
       "errors": {
-        "required": "Veuillez remplir tous les champs et confirmer votre statut.",
-        "network": "Une erreur est survenue. Veuillez réessayer ou écrire à team@sereel.com."
+        "required": "Veuillez remplir tous les champs et cocher la case.",
+        "network": "Votre demande n'est pas partie. Veuillez réessayer ou écrire à team@sereel.com."
       }
     }
   },
   "issuers": {
     "seo": {
-      "title": "Tokenisation pour fonds, gérants et family offices",
-      "description": "Sereel émet parts de fonds et titres de dette sous forme de tokens, et gère souscriptions, rachats et registre des investisseurs. Vous gardez le fonds."
+      "title": "Tokenisation pour fonds et sociétés de gestion",
+      "description": "Sereel met en place vos parts de fonds ou titres de dette sous forme de tokens, avec souscriptions, rachats et registre au même endroit."
     },
     "hero": {
-      "label": "Tokenisation pour les fonds",
-      "heading": "Facilitez l'entrée dans votre fonds, et la sortie",
-      "body": "Un investisseur dit oui plus facilement quand l'entrée demande moins de papier et que la sortie est claire. Sereel émet vos parts ou vos titres de dette sous forme de tokens et s'occupe de la gestion qui va avec. Vous gardez le fonds et la relation avec les investisseurs.",
+      "heading": "Facilitez l'entrée et la sortie des investisseurs de votre fonds",
+      "body": "Nous mettons en place vos parts ou titres de dette sous forme de tokens, et vous donnons un seul système pour les souscriptions, les rachats et le suivi qui va avec. Vous gardez le fonds et la relation avec vos investisseurs.",
       "cta": "Parlez-nous de votre fonds",
       "alt": "L'écran de vérification d'un token dans Sereel, pour une obligation d'exemple sur le réseau de test Ethereum Sepolia"
     },
     "audience": {
-      "label": "Pour qui",
-      "heading": "Fonds, sociétés de gestion et family offices",
-      "items": [
-        "Vous gérez de la dette privée, du revenu fixe, du financement de projets ou un autre fonds privé",
-        "Des investisseurs vous ont demandé comment vendre avant la fin du fonds, ou vous allez lever un nouveau fonds",
-        "Votre fonds ou votre société émettrice existe, ou vos avocats la mettent en place",
-        "Vous vous adressez à des investisseurs professionnels ou qualifiés"
+      "heading": "Pour qui nous le faisons",
+      "paragraphs": [
+        "Ce travail s'adresse aux gérants de fonds, aux sociétés de gestion et aux family offices, par exemple en dette privée, en revenu fixe ou en financement de projets. Il y a souvent une raison de s'y intéresser maintenant : un nouveau fonds à lever, ou des investisseurs qui demandent comment vendre avant la fin du fonds.",
+        "Il vous faut un fonds ou une société émettrice qui existe déjà, ou des avocats en train de la créer. Vos investisseurs doivent être professionnels ou qualifiés."
       ]
     },
     "problem": {
-      "label": "Le problème",
-      "heading": "Chaque changement de main se fait à la main",
+      "heading": "Ce qui se passe quand un investisseur veut partir",
       "paragraphs": [
-        "Quand un investisseur veut partir plus tôt, il faut trouver un acheteur, le vérifier, préparer les documents et mettre le registre à jour. Un nouvel investisseur demande presque le même travail. Les petits montants ne valent plus la peine, et certains investisseurs renoncent parce qu'ils ne voient pas comment sortir."
+        "Quelqu'un doit trouver un acheteur, vérifier son identité, préparer les documents et mettre le registre à jour. Un nouvel investisseur demande presque le même travail. À la longue, les petits montants n'en valent plus la peine, et certains investisseurs renoncent parce qu'ils ne voient pas comment sortir."
       ]
     },
     "get": {
-      "label": "Ce que vous obtenez",
-      "heading": "Ce que Sereel gère pour vous",
+      "heading": "Ce que nous mettons en place pour vous",
       "items": [
         {
           "title": "Vos parts ou titres de dette sous forme de tokens",
-          "body": "Fondés sur ERC-3643 et CMTAT, deux standards ouverts pour les titres réglementés."
+          "body": "Nous utilisons ERC-3643 et CMTAT, deux standards ouverts pour les titres réglementés. Vous avez le choix entre les deux sur les chaînes EVM, et CMTAT sur Solana."
+        },
+        {
+          "title": "Vos règles sur qui peut les détenir",
+          "body": "Vous pouvez tenir une liste de détenteurs approuvés, et le token refuse alors tout transfert vers une personne qui n'y figure pas. Sur les chaînes EVM, vous pouvez aussi plafonner l'émission."
         },
         {
           "title": "Souscriptions et rachats",
-          "body": "Les investisseurs demandent à entrer ou à sortir, et vous traitez les demandes à la valeur nette d'inventaire du fonds."
+          "body": "Les investisseurs demandent à entrer ou à sortir, et vous traitez leurs demandes à la valeur nette d'inventaire du fonds."
         },
         {
           "title": "Un seul registre des investisseurs",
-          "body": "Détenteurs et transferts figurent dans un registre unique que votre administrateur peut rapprocher."
+          "body": "Les détenteurs et les transferts sont dans un seul registre, que votre administrateur peut comparer au sien."
         }
       ]
     },
     "steps": {
-      "label": "Comment ça marche",
-      "heading": "Du premier appel au premier investisseur",
+      "heading": "Comment nous y arrivons",
       "items": [
-        {
-          "title": "Premier appel",
-          "body": "Vous nous parlez du fonds, de ses investisseurs et de votre calendrier."
-        },
-        {
-          "title": "Règles",
-          "body": "Nous traduisons les conditions de vos documents en règles dans le token."
-        },
-        {
-          "title": "Test",
-          "body": "Vous et votre administrateur essayez le cycle complet sur un réseau de test."
-        },
-        {
-          "title": "Émission",
-          "body": "Les parts ou titres de dette vont aux investisseurs que vous avez approuvés."
-        },
-        {
-          "title": "Gestion",
-          "body": "Souscriptions, rachats et transferts utilisent le même registre."
-        }
+        "Lors d'un premier appel, vous nous parlez du fonds, de ses investisseurs et de la date que vous visez.",
+        "Nous reprenons de vos documents les règles sur qui peut détenir vos parts ou titres de dette, et nous les configurons dans le token.",
+        "Vous et votre administrateur essayez tout le cycle sur un réseau de test, y compris un rachat.",
+        "Vous émettez les parts ou les titres de dette auprès des investisseurs que vous avez approuvés.",
+        "Ensuite, les souscriptions, les rachats et les transferts passent tous par le même registre."
       ]
     },
     "roles": {
-      "label": "Qui fait quoi",
-      "columns": [
-        {
-          "title": "Vous apportez",
-          "body": "le fonds ou la société émettrice, ses documents juridiques, votre administrateur et votre dépositaire, et vos investisseurs."
-        },
-        {
-          "title": "Sereel apporte",
-          "body": "les tokens, leurs règles, et le système pour les souscriptions, les rachats et le registre."
-        }
-      ],
-      "note": "Les tokens n'attirent pas d'acheteurs à eux seuls. Si cela convient à votre fonds, nous pouvons aussi le présenter dans nos offres, ouvertes aux investisseurs qualifiés après examen."
+      "heading": "Qui fait quoi",
+      "paragraphs": [
+        "Vous apportez le fonds ou la société émettrice, ses documents juridiques et vos investisseurs, ainsi que votre administrateur et votre dépositaire. Nous apportons les tokens et le système qui les fait fonctionner.",
+        "Les tokens ne vous trouveront pas d'acheteurs à eux seuls. Si cela convient à votre fonds, nous pouvons aussi le présenter dans nos offres, que les investisseurs qualifiés peuvent consulter après examen de leur demande."
+      ]
     },
     "credentials": {
       "heading": "Références"
@@ -265,9 +215,9 @@
       "role": "Rôle",
       "vertical": "Type d'actif",
       "assetCountry": "Pays de l'actif ou du fonds",
-      "size": "Taille de l'opération",
-      "timeline": "Calendrier",
-      "providers": "Déjà nommés",
+      "size": "Montant que vous prévoyez de lever",
+      "timeline": "Quand vous voulez commencer",
+      "providers": "Qui vous avez déjà nommé",
       "message": "Message",
       "consent": "J'accepte que Sereel me contacte au sujet de cette demande.",
       "privacyLink": "Politique de confidentialité",
@@ -290,7 +240,7 @@
         "within3Months": "Dans les 3 mois",
         "3to6Months": "3-6 mois",
         "6to12Months": "6-12 mois",
-        "exploring": "En phase d'exploration"
+        "exploring": "Nous étudions encore la question"
       },
       "providerOptions": {
         "trustee": "Trustee",
@@ -300,14 +250,14 @@
       "errors": {
         "required": "Ce champ est obligatoire.",
         "email": "Saisissez une adresse e-mail valide.",
-        "consent": "Veuillez confirmer que vous acceptez d'être contacté(e).",
-        "network": "Une erreur s'est produite. Veuillez réessayer ou écrire à team@sereel.com."
+        "consent": "Veuillez cocher la case pour que nous puissions vous répondre.",
+        "network": "Votre message n'est pas parti. Veuillez réessayer ou écrire à team@sereel.com."
       },
       "sending": "Envoi en cours…",
       "submit": "Envoyer",
       "success": {
-        "heading": "Merci.",
-        "body": "Nous répondrons sous un jour ouvré.",
+        "heading": "Merci, nous avons bien reçu votre message",
+        "body": "Nous vous répondrons sous un jour ouvré.",
         "backLink": "Retour à l'accueil"
       },
       "selectPlaceholder": "Sélectionner…"
@@ -315,28 +265,25 @@
   },
   "about": {
     "seo": {
-      "title": "À propos de Sereel",
-      "description": "Sereel propose conservation, tokenisation et aide à l'agrément aux institutions, depuis Chicago, Nairobi et Kigali."
+      "title": "Qui sommes-nous",
+      "description": "Sereel fait le travail technique des entreprises qui conservent des actifs numériques, émettent des fonds ou des titres de dette, ou demandent une licence."
     },
-    "eyebrow": "À propos",
     "hero": {
-      "heading": "Nous construisons les systèmes dont les institutions ont besoin pour travailler avec les actifs numériques",
-      "lede": "Sereel s'adresse aux entreprises qui conservent des actifs pour d'autres, émettent des fonds et des titres de dette, ou ont besoin d'une licence au Kenya. Nous fournissons la technologie et faisons le travail technique avec vous."
+      "heading": "Nous aidons les institutions sur le volet technique des actifs numériques",
+      "lede": "Vous conservez peut-être des actifs pour d'autres, vous émettez un fonds, ou vous demandez une licence d'actifs virtuels. Dans chaque cas, nous apportons la technologie et faisons le travail technique avec vous."
     },
     "mission": {
-      "eyebrow": "Mission",
       "heading": "Ce que nous faisons, et ce qui reste entre vos mains",
-      "paragraph1": "Sereel opère à la rencontre de la finance traditionnelle et des actifs numériques. Nous développons une technologie de conservation, émettons parts de fonds et titres de dette sous forme de tokens, et préparons la partie technique des demandes de licence.",
-      "paragraph2": "Vous restez l'émetteur, le dépositaire ou le titulaire de la licence. Vos avocats donnent les conseils juridiques, et le régulateur prend sa propre décision."
+      "paragraph1": "Nous créons des portefeuilles à plusieurs approbations, mettons en place des parts de fonds et des titres de dette sous forme de tokens, et rédigeons la partie technique des demandes de licence. Nous avons aussi une première version d'un signataire post-quantique, et nous cherchons des institutions qui veulent la tester.",
+      "paragraph2": "Vous restez l'émetteur, le dépositaire ou le titulaire de la licence. Vos avocats vous conseillent sur le droit, et le régulateur prend sa propre décision."
     },
     "credentials": {
-      "eyebrow": "Références",
-      "heading": "Reconnus par les organismes qui fixent les normes.",
-      "link": "Voir sur cmta.ch",
+      "heading": "Références",
+      "link": "Voir la liste sur cmta.ch",
       "items": {
         "cmta": {
-          "title": "CMTA Recognized Expert",
-          "detail": "Prestataire technologique de la Capital Markets and Technology Association, l'un des six au monde."
+          "title": "Expert reconnu par la CMTA",
+          "detail": "La Capital Markets and Technology Association, en Suisse, nous compte parmi ses prestataires technologiques. Il y en a six dans le monde."
         },
         "canton": {
           "title": "Validateur du Canton Network",
@@ -344,14 +291,12 @@
         },
         "vacc": {
           "title": "Virtual Assets Chamber",
-          "detail": "Membre du comité des normes de la Virtual Assets Chamber."
+          "detail": "Nous siégeons à son comité des normes."
         }
       }
     },
     "footprint": {
-      "eyebrow": "Implantations",
-      "headingStart": "Où nous",
-      "headingHighlight": "opérons.",
+      "heading": "Où nous sommes",
       "locations": {
         "chicago": {
           "city": "Chicago",
@@ -370,14 +315,12 @@
   },
   "contact": {
     "seo": {
-      "title": "Contact",
-      "description": "Parlez à Sereel de conservation et de signature post-quantique, de la tokenisation d'un fonds ou d'une licence VASP au Kenya. Bureaux à Chicago, Nairobi et Kigali."
+      "title": "Nous contacter",
+      "description": "Écrivez à Sereel au sujet d'une demande de licence, d'un fonds à émettre sous forme de tokens ou de la façon dont votre entreprise signe ses transactions."
     },
-    "eyebrow": "Contact",
     "hero": {
-      "headingStart": "",
-      "headingHighlight": "Parlons-en.",
-      "lede": "Dites-nous ce que vous conservez, ce que vous voulez émettre ou la licence qu'il vous faut. Nous répondons sous un jour ouvré."
+      "heading": "Dites-nous sur quoi vous travaillez",
+      "lede": "Dites-nous si possible ce que vous conservez ou voulez émettre, ou quelle licence vous demandez. Nous répondons sous un jour ouvré."
     },
     "form": {
       "fields": {
@@ -394,28 +337,28 @@
           "placeholder": "jeanne@votreentreprise.com"
         },
         "institution": {
-          "label": "Institution",
+          "label": "Société",
           "placeholder": "Votre entreprise"
         },
         "message": {
           "label": "Message",
-          "placeholder": "De quoi souhaitez-vous parler ?"
+          "placeholder": "Sur quoi travaillez-vous, et pour quand ?"
         }
       },
-      "submit": "Envoyer le message →",
+      "submit": "Envoyer le message",
       "errors": {
-        "required": "Veuillez renseigner tous les champs obligatoires"
+        "required": "Veuillez indiquer votre nom, votre e-mail et votre message."
       },
       "status": {
-        "sending": "Envoi en cours...",
-        "success": "Merci de nous avoir contactés !",
-        "genericError": "Une erreur s'est produite. Veuillez réessayer.",
-        "networkError": "Une erreur réseau s'est produite. Veuillez réessayer."
+        "sending": "Envoi en cours",
+        "success": "Merci, nous avons bien reçu votre message. Nous vous répondrons sous un jour ouvré.",
+        "genericError": "Votre message n'est pas parti. Veuillez réessayer ou écrire à team@sereel.com.",
+        "networkError": "Votre message n'est pas parti. Veuillez réessayer ou écrire à team@sereel.com."
       }
     },
     "info": {
       "emailLabel": "E-mail",
-      "locationsLabel": "Bureaux",
+      "locationsLabel": "Où nous sommes",
       "locations": {
         "chicago": "Chicago",
         "nairobi": "Nairobi",
@@ -425,213 +368,113 @@
   },
   "faq": {
     "seo": {
-      "title": "FAQ — Questions sur la tokenisation",
-      "description": "Réponses aux questions courantes sur Sereel : tokenisation, règlement blockchain, conservation, conformité et adoption institutionnelle d'actifs tokenisés."
+      "title": "Les questions qu'on nous pose",
+      "description": "Nos réponses sur Sereel : ce que nous faisons, si nous détenons vos actifs, les réseaux pris en charge et le pilote de notre signataire."
     },
-    "eyebrow": "Introduction",
-    "heading": {
-      "line1": "Questions",
-      "highlight": "Répondues"
-    },
-    "lede": "Une courte introduction destinée aux équipes institutionnelles qui évaluent une infrastructure de tokenisation.",
-    "sections": {
-      "aboutSereel": {
+    "heading": "Les questions qu'on nous pose",
+    "lede": "Si la vôtre n'y est pas, écrivez-nous et une personne vous répondra.",
+    "groups": [
+      {
         "title": "À propos de Sereel",
-        "items": {
-          "whatIsSereel": {
-            "question": "Qu'est-ce que Sereel ?",
-            "answer": "Sereel fournit une infrastructure de niveau institutionnel pour l'émission, la gestion, la distribution et l'administration du cycle de vie des actifs réels (RWA) et des produits d'investissement tokenisés. Elle aide les institutions réglementées, les gestionnaires d'actifs, les émetteurs et les plateformes d'investissement à faire migrer des produits financiers traditionnels vers une infrastructure blockchain, tout en maintenant la conformité, la gouvernance et les protections des investisseurs. Sereel ne modifie pas l'actif sous-jacent — elle modernise la manière dont la propriété, les transferts, le reporting et le règlement sont gérés."
+        "items": [
+          {
+            "question": "Que fait Sereel ?",
+            "answer": "Nous faisons le travail technique des entreprises qui travaillent avec des actifs numériques réglementés. Il peut s'agir de rédiger la partie technique d'une demande de licence, de mettre en place un fonds sous forme de tokens ou de créer les portefeuilles avec lesquels une entreprise signe. Vous pouvez venir pour un seul de ces besoins."
           },
-          "whatIsTokenisation": {
-            "question": "Qu'est-ce que la tokenisation ?",
-            "answer": "La tokenisation est le processus consistant à représenter les droits de propriété sur un actif réel ou un produit d'investissement sous la forme d'un enregistrement numérique sécurisé sur une infrastructure blockchain. Les exemples incluent l'immobilier, le crédit privé, les fonds monétaires, les projets d'infrastructure, les matières premières, les produits de taux, les produits structurés et les participations en private equity. L'actif sous-jacent reste inchangé — la tokenisation crée un cadre plus efficace pour la propriété et la distribution."
+          {
+            "question": "Sereel est-elle une plateforme d'échange de cryptomonnaies ?",
+            "answer": "Non. Vous ne pouvez pas acheter ou vendre de cryptomonnaies chez nous. Nous travaillons pour des entreprises, et une plateforme d'échange peut en faire partie."
           },
-          "doesTokenisationChangeValue": {
-            "question": "La tokenisation modifie-t-elle la valeur d'un actif ?",
-            "answer": "Non. La tokenisation ne crée pas de valeur en elle-même. La valeur d'un actif tokenisé reste liée à l'actif sous-jacent, au produit d'investissement ou aux flux de trésorerie qu'il représente. Ce qui change, c'est la manière dont la propriété est enregistrée, transférée, administrée et déclarée."
-          },
-          "isCryptocurrencyPlatform": {
-            "question": "Sereel est-elle une plateforme de cryptomonnaie ?",
-            "answer": "Non. Sereel est une infrastructure destinée aux produits financiers réglementés et aux actifs réels. Bien que la blockchain soit utilisée comme technologie sous-jacente, l'objectif est une infrastructure d'investissement institutionnelle — et non le trading spéculatif de cryptomonnaies."
-          },
-          "isIssuerOrSponsor": {
-            "question": "Sereel est-elle l'émetteur ou le promoteur d'actifs ?",
-            "answer": "Non. Sereel fournit les rails pour l'émission, la conservation, les contrôles de conformité, le règlement, les souscriptions, les rachats et les transferts contrôlés. L'émetteur est propriétaire de l'actif, des informations communiquées, de la relation avec l'investisseur, des obligations et de la performance."
-          },
-          "whoIsBuiltFor": {
-            "question": "À qui s'adresse Sereel ?",
-            "answer": "Sereel est conçue pour les gestionnaires d'actifs, les gérants de fonds, les banques, les émetteurs, les plateformes d'investissement, les family offices, les investisseurs institutionnels, les promoteurs immobiliers, les gestionnaires de crédit privé, les partenaires de distribution et les équipes de conformité."
+          {
+            "question": "Sereel est-elle l'émetteur des fonds sur lesquels elle travaille ?",
+            "answer": "Non, l'émetteur est toujours le client. C'est lui qui détient l'actif, les documents d'offre et la relation avec les investisseurs, et qui répond de la performance de l'investissement."
           }
-        }
+        ]
       },
-      "whyBlockchain": {
-        "title": "Pourquoi la blockchain ?",
-        "items": {
-          "whyBlockchainForInvestments": {
-            "question": "Pourquoi utiliser la blockchain pour les produits d'investissement ?",
-            "answer": "L'infrastructure financière traditionnelle peut être lente, fragmentée et fortement dépendante d'un rapprochement manuel. La blockchain permet un règlement plus rapide, une meilleure transparence, des registres de propriété immuables, des opérations sur titres automatisées, une charge administrative réduite, des pistes d'audit renforcées et une accessibilité élargie. Sereel utilise la blockchain pour améliorer l'infrastructure, et non pour remplacer les cadres juridiques et réglementaires."
+      {
+        "title": "Agrément",
+        "items": [
+          {
+            "question": "Pouvez-vous nous obtenir une licence ?",
+            "answer": "Seul le régulateur peut l'accorder. Nous vous aidons à déposer un dossier complet en cherchant ce qui manque et en rédigeant la partie technique. Vos avocats font la partie juridique."
           },
-          "whyNotDatabase": {
-            "question": "Pourquoi ne pas simplement utiliser une base de données traditionnelle ?",
-            "answer": "Les bases de données traditionnelles dépendent d'une partie centrale pour maintenir la confiance et rapprocher les registres. La blockchain fournit une source de vérité partagée, vérifiable de manière indépendante par de multiples parties prenantes — émetteurs, investisseurs, dépositaires, administrateurs et régulateurs — qui ont toutes besoin de registres cohérents."
+          {
+            "question": "Qu'est-ce qu'une analyse d'écarts ?",
+            "answer": "Nous examinons vos systèmes, vos contrôles et vos documents, et les comparons à ce que la demande exige. Vous recevez une liste écrite de ce qui manque et un plan pour y remédier. C'est un travail payant, et il vient avant tout le reste."
           },
-          "benefitOfInstantSettlement": {
-            "question": "Quel est l'avantage du règlement instantané ?",
-            "answer": "Le règlement des titres traditionnels prend souvent plusieurs jours. Le règlement basé sur la blockchain peut permettre à la propriété et au paiement d'être transférés simultanément, réduisant ainsi les délais et le risque de contrepartie. Cela améliore l'efficacité du capital, la gestion de la liquidité, l'intégration des investisseurs, la rapidité opérationnelle et la certitude du règlement."
+          {
+            "question": "Quelles juridictions couvrez-vous ?",
+            "answer": "Nous aidons à préparer les demandes de licence VASP au Kenya. L'Afrique du Sud, le Nigeria, le Ghana et le Rwanda sont en préparation."
           }
-        }
+        ]
       },
-      "multiChain": {
-        "title": "Infrastructure multi-chaînes",
-        "items": {
-          "whyMultiChain": {
-            "question": "Pourquoi Sereel est-elle multi-chaînes ?",
-            "answer": "Aucune blockchain unique ne convient à toutes les institutions, tous les marchés ou tous les cas d'usage. L'approche multi-chaînes de Sereel donne aux émetteurs accès à différents écosystèmes, pools de liquidité et communautés d'investisseurs, tout en conservant la même logique de conformité et de gouvernance sur l'ensemble des déploiements."
+      {
+        "title": "Émission de tokens",
+        "items": [
+          {
+            "question": "Que veut dire tokeniser un fonds ?",
+            "answer": "Les parts du fonds sont enregistrées sous forme de tokens sur une blockchain, et c'est là que l'on suit qui détient quoi. Le fonds lui-même, ses actifs et ses documents juridiques ne changent pas."
           },
-          "whyMultiChainMattersForRwa": {
-            "question": "Pourquoi le déploiement multi-chaînes est-il important pour les RWA ?",
-            "answer": "Le déploiement multi-chaînes aide les émetteurs à éviter la dépendance à un réseau unique et favorise une distribution et une interopérabilité plus larges. Il contribue à élargir la portée auprès des investisseurs, l'accès à la liquidité, la résilience du réseau, la flexibilité de l'écosystème et la pérennité de l'infrastructure — en particulier à mesure que le marché de la tokenisation continue de se développer."
+          {
+            "question": "Cela augmente-t-il la valeur de l'actif ?",
+            "answer": "Non. Un token vaut ce que vaut l'actif qu'il représente. Ce qui peut changer, c'est le travail nécessaire pour faire entrer et sortir les investisseurs."
           },
-          "whichNetworksSupported": {
-            "question": "Quels réseaux Sereel prend-elle en charge ?",
-            "answer": "Sereel prend en charge toutes les chaînes compatibles EVM, Solana, Canton, Bitcoin, IOTA, les réseaux blockchain publics, les environnements blockchain privés et les déploiements ZKsync Prividium. Le choix du réseau dépend de la structure du produit, du modèle de conservation, des exigences de confidentialité, de l'accès des investisseurs et des besoins réglementaires."
+          {
+            "question": "Nos investisseurs pourront-ils vendre plus facilement ?",
+            "answer": "Le transfert peut être plus simple, car les détenteurs approuvés et le registre sont déjà dans un seul système. Il faut toujours quelqu'un qui veuille acheter, et un token ne peut pas le garantir."
+          },
+          {
+            "question": "Pouvons-nous contrôler qui détient les tokens ?",
+            "answer": "Oui. Vous pouvez tenir une liste de détenteurs approuvés, et le token refuse tout transfert vers une personne qui n'y figure pas. Ce sont vos avocats qui décident des règles."
+          },
+          {
+            "question": "Avec quels réseaux travaillez-vous ?",
+            "answer": "Nous mettons en place des tokens sur les chaînes EVM et sur Solana. Nos portefeuilles sont conçus pour Bitcoin, les réseaux EVM, Solana, Stellar et IOTA. Nous exploitons aussi un validateur sur le Canton Network."
+          },
+          {
+            "question": "Que nous faut-il avant de commencer ?",
+            "answer": "Il vous faut un fonds ou une société émettrice, ou des avocats en train de la créer, et une idée claire de vos investisseurs. Il est utile de connaître déjà votre administrateur et votre dépositaire. S'il vous manque quelque chose, parlez-nous quand même, et nous vous dirons ce qui peut attendre."
+          },
+          {
+            "question": "Nos développeurs peuvent-ils connecter leurs propres systèmes ?",
+            "answer": "Nous publions sur npm un kit TypeScript, @sereel/sdk, qui lit les données des actifs et fonctionne avec nos contrats de fonds. Dites-nous quels systèmes vous utilisez, et nous vous dirons ce que leur connexion demanderait."
           }
-        }
+        ]
       },
-      "securityCustodyRecovery": {
-        "title": "Sécurité, conservation et recouvrement",
-        "items": {
-          "howAssetsSecured": {
-            "question": "Comment les actifs tokenisés sont-ils sécurisés ?",
-            "answer": "La sécurité est conçue en plusieurs couches et peut inclure la conservation institutionnelle, des contrôles multi-signatures, le calcul multipartite sécurisé (MPC), des modules matériels de sécurité (HSM), des permissions basées sur les rôles, des pistes d'audit et des contrôles de gouvernance. Cette conception vise à répondre aux attentes institutionnelles, et non aux standards des cryptomonnaies grand public."
+      {
+        "title": "Conservation et signature",
+        "items": [
+          {
+            "question": "Sereel est-elle notre dépositaire ?",
+            "answer": "Non. Vous êtes le dépositaire, ou vous travaillez avec un dépositaire agréé. Nous fournissons la technologie des portefeuilles."
           },
-          "whatIsMultiSig": {
-            "question": "Qu'est-ce que la sécurité multi-signatures ?",
-            "answer": "La sécurité multi-signatures exige plus d'une approbation autorisée avant qu'une transaction puisse être exécutée. Cela réduit le risque de point de défaillance unique, le risque de fraude interne, les erreurs opérationnelles et l'exposition en cas de compromission des clés."
+          {
+            "question": "Que veut dire post-quantique ?",
+            "answer": "Le mot désigne des signatures conçues pour résister à un grand ordinateur quantique, qui pourrait casser celles que la plupart des réseaux utilisent aujourd'hui. À ce jour, personne n'a montré qu'un tel ordinateur existe."
           },
-          "whatIsMpcCustody": {
-            "question": "Qu'est-ce que la conservation par MPC ?",
-            "answer": "Le MPC (calcul multipartite sécurisé) répartit le contrôle cryptographique sans exposer une clé privée complète en un seul endroit. Cela renforce la sécurité tout en permettant des opérations contrôlées et des processus de recouvrement."
+          {
+            "question": "Peut-on acheter le signataire ?",
+            "answer": "Pas encore. C'est une première version qui fonctionne, et nous cherchons des institutions qui veulent la tester avec nous."
           },
-          "whatIfKeyLost": {
-            "question": "Que se passe-t-il en cas de perte d'une clé privée ?",
-            "answer": "Des procédures de recouvrement peuvent être intégrées au modèle de conservation et de gouvernance, notamment le recouvrement par multi-signatures, le recouvrement par MPC, des signataires de secours, des processus de recouvrement approuvés par la gouvernance et un accompagnement par la conservation institutionnelle. Les conditions de recouvrement doivent toujours être définies avant l'émission."
+          {
+            "question": "Le signataire rend-il nos bitcoins post-quantiques ?",
+            "answer": "Non, car Bitcoin n'accepte pas les signatures post-quantiques aujourd'hui. La page sur la conservation indique ce que cinq réseaux acceptent."
           },
-          "doesSereelCustodyAssets": {
-            "question": "Sereel assure-t-elle la conservation des actifs des clients ?",
-            "answer": "Non. La conservation reste assurée par des dépositaires agréés, des prestataires réglementés ou la structure juridique désignée pour le produit. Sereel fournit l'infrastructure sans jamais devenir propriétaire des actifs des investisseurs."
+          {
+            "question": "Que se passe-t-il si quelqu'un perd une clé ?",
+            "answer": "Cela dépend de la façon dont le portefeuille a été configuré. Nous convenons avec vous des étapes de récupération, par écrit, avant d'y placer des actifs."
           },
-          "whatIfSereelCeasesOperations": {
-            "question": "Que se passe-t-il si Sereel cesse ses activités ?",
-            "answer": "Les registres de tokens demeurent on-chain. Les droits des investisseurs continuent d'être régis par la structure juridique, les documents de transaction et les conditions applicables à l'actif — et non par un seul fournisseur de logiciel."
+          {
+            "question": "Que deviennent nos tokens si Sereel ferme ?",
+            "answer": "Les tokens et le registre des détenteurs restent sur la blockchain, et les droits de vos investisseurs viennent toujours de vos documents juridiques. Il vous faudrait un autre prestataire pour la gestion quotidienne."
           }
-        }
-      },
-      "complianceLegal": {
-        "title": "Conformité et structure juridique",
-        "items": {
-          "areTokenisedAssetsLegal": {
-            "question": "Les actifs tokenisés sont-ils légaux ?",
-            "answer": "Dans de nombreuses juridictions, les actifs tokenisés sont reconnus au regard des lois existantes sur les valeurs mobilières, les trusts, la propriété ou l'investissement. La tokenisation modifie généralement le registre de propriété et le processus de transfert — elle ne remplace pas les droits juridiques attachés à l'actif."
-          },
-          "howSereelSupportsCompliance": {
-            "question": "Comment Sereel soutient-elle la conformité ?",
-            "answer": "Sereel peut prendre en charge les contrôles KYC, les contrôles AML/CFT (LCB-FT), la liste blanche des investisseurs, les restrictions par juridiction, les restrictions de transfert, les vérifications d'éligibilité des investisseurs et le reporting de conformité. Ces contrôles peuvent être intégrés directement au processus d'émission et de transfert."
-          },
-          "canEligibilityBeEnforced": {
-            "question": "Les règles d'éligibilité des investisseurs peuvent-elles être appliquées automatiquement ?",
-            "answer": "Oui. Les émetteurs peuvent définir des règles telles que la réserve aux investisseurs accrédités, la réserve aux investisseurs institutionnels, les restrictions géographiques, les périodes de détention minimales et les limites de concentration des investisseurs. Les transferts peuvent ensuite être automatiquement restreints aux portefeuilles qualifiés et aux investisseurs approuvés."
-          },
-          "whoDeterminesJurisdiction": {
-            "question": "Qui détermine la juridiction applicable ?",
-            "answer": "C'est l'émetteur. La structure juridique, le droit applicable et les conditions destinées aux investisseurs sont établis lors de l'émission et demeurent opposables indépendamment de la couche blockchain."
-          }
-        }
-      },
-      "tokenisedAssetsProducts": {
-        "title": "Actifs et produits tokenisés",
-        "items": {
-          "whatAssetsCanBeTokenised": {
-            "question": "Quels types d'actifs peuvent être tokenisés ?",
-            "answer": "Sereel peut prendre en charge un large éventail de classes d'actifs, notamment l'immobilier, le crédit privé, les fonds, les produits de taux, les matières premières, les actifs d'infrastructure, les produits structurés, les participations en private equity, les instruments indexés sur des revenus et les produits d'investissement alternatifs."
-          },
-          "canFundsBeTokenised": {
-            "question": "Les fonds traditionnels peuvent-ils être tokenisés ?",
-            "answer": "Oui. Les fonds traditionnels, y compris les fonds privés et les autres structures de placement collectif, peuvent être représentés au moyen de registres de propriété tokenisés."
-          },
-          "canTokenisationImproveLiquidity": {
-            "question": "La tokenisation peut-elle améliorer la liquidité ?",
-            "answer": "Potentiellement, oui. La tokenisation peut favoriser la propriété fractionnée, des tickets d'investissement plus réduits, un accès élargi aux investisseurs et une participation au marché secondaire. Toutefois, la liquidité dépend toujours de la demande du marché, de la participation des investisseurs et de la disponibilité de plateformes de négociation conformes."
-          },
-          "whatIsFractionalOwnership": {
-            "question": "Qu'est-ce que la propriété fractionnée ?",
-            "answer": "La propriété fractionnée signifie qu'un actif est divisé en unités de propriété plus petites. Cela peut abaisser les seuils d'entrée et faciliter la participation d'un plus grand nombre d'investisseurs."
-          }
-        }
-      },
-      "institutionalInfrastructure": {
-        "title": "Infrastructure institutionnelle",
-        "items": {
-          "whatMakesInstitutionalGrade": {
-            "question": "Qu'est-ce qui fait de Sereel une infrastructure de niveau institutionnel ?",
-            "answer": "Sereel est conçue autour d'une architecture axée en priorité sur la conformité, d'intégrations de conservation sécurisées, de contrôles de gouvernance, de standards de règlement institutionnels, d'intégrations via API, de l'auditabilité, de la scalabilité et de l'adaptabilité réglementaire. La plateforme est destinée aux acteurs professionnels du marché et aux cas d'usage réglementés."
-          },
-          "howIntegratesWithExistingSystems": {
-            "question": "Comment Sereel s'intègre-t-elle aux systèmes existants ?",
-            "answer": "Sereel peut se connecter via API à des systèmes existants tels que les plateformes d'administration de fonds, les agents de transfert, les dépositaires, les systèmes bancaires, les outils de reporting, les systèmes de trésorerie et les plateformes d'investissement — aidant ainsi les institutions à adopter la tokenisation sans remplacer l'intégralité de leur pile opérationnelle."
-          },
-          "canBeWhiteLabelled": {
-            "question": "Sereel peut-elle être proposée en marque blanche ?",
-            "answer": "Oui. Les institutions peuvent lancer des produits sous leur propre marque, tandis que Sereel fournit l'infrastructure en coulisses."
-          },
-          "howCorporateActionsManaged": {
-            "question": "Comment les opérations sur titres sont-elles gérées ?",
-            "answer": "Les opérations sur titres peuvent être automatisées grâce à des flux de travail programmables couvrant les paiements de coupons, les distributions de dividendes, les paiements d'intérêts, les rachats, les événements d'échéance et les notifications aux investisseurs — réduisant le travail manuel et améliorant la cohérence."
-          }
-        }
-      },
-      "riskGovernance": {
-        "title": "Risque et gouvernance",
-        "items": {
-          "mainRisks": {
-            "question": "Quels sont les principaux risques que les utilisateurs doivent comprendre ?",
-            "answer": "Comme toute infrastructure financière, la tokenisation comporte des risques, notamment l'évolution réglementaire, les limites de liquidité du marché, les défaillances technologiques, le risque de conservation, le risque lié aux smart contracts et la complexité juridictionnelle. Ces risques doivent être clairement communiqués dans les documents d'offre et les documents juridiques."
-          },
-          "howUpgradesHandled": {
-            "question": "Comment les mises à niveau sont-elles gérées ?",
-            "answer": "Le cas échéant, les mises à niveau doivent être encadrées par un processus d'approbation clair. Les règles critiques de conformité et de propriété doivent rester strictement contrôlées, toute modification n'étant apportée que dans le cadre de procédures de gouvernance définies."
-          },
-          "areTokensValidIfPlatformChanges": {
-            "question": "Les tokens restent-ils valides en cas de changement de plateforme ?",
-            "answer": "Oui, à condition que la structure juridique et les conditions d'émission demeurent en place. Le token constitue un enregistrement de la propriété, mais les droits opposables découlent de la documentation juridique qui sous-tend le produit."
-          }
-        }
-      },
-      "gettingStarted": {
-        "title": "Pour démarrer",
-        "items": {
-          "whatIssuerNeedsToLaunch": {
-            "question": "De quoi un émetteur a-t-il besoin pour lancer un produit tokenisé ?",
-            "answer": "En règle générale, un émetteur a besoin d'une structure d'actif ou de fonds définie, d'un examen juridique et réglementaire, de règles d'éligibilité des investisseurs, d'un plan de distribution, d'un cadre de reporting, d'approbations de gouvernance et d'un plan d'intégration technique."
-          },
-          "canSupportSimpleAndComplex": {
-            "question": "Sereel peut-elle prendre en charge des produits aussi bien simples que complexes ?",
-            "answer": "Oui. Sereel peut prendre en charge des produits plus simples, tels que l'émission d'un actif unique, ainsi que des structures plus complexes impliquant l'administration de fonds, des règles de distribution, une logique de conformité et des événements de cycle de vie."
-          },
-          "whatIsSereelBuilding": {
-            "question": "Que construit Sereel ?",
-            "answer": "Sereel construit la couche d'infrastructure institutionnelle des marchés de capitaux tokenisés — reliant la finance traditionnelle à une infrastructure de marché fondée sur la blockchain, de manière conforme, sécurisée et adaptée à un usage réel."
-          }
-        }
+        ]
       }
-    },
+    ],
     "cta": {
-      "heading": {
-        "line1": "Encore des",
-        "highlight": "Questions ?"
-      },
-      "description": "Notre équipe est prête à vous aider à comprendre comment Sereel peut transformer la stratégie de tokenisation de votre institution.",
-      "button": "Contacter notre équipe"
+      "heading": "Posez-nous une autre question",
+      "description": "Nous répondons sous un jour ouvré.",
+      "button": "Nous contacter"
     }
   },
   "privacy": {
@@ -1126,56 +969,48 @@
   },
   "custody": {
     "seo": {
-      "title": "Conservation institutionnelle et signature post-quantique",
-      "description": "Technologie de conservation pour institutions : portefeuilles à plusieurs approbateurs et signataire matériel post-quantique en pilote."
+      "title": "Conservation et signature post-quantique",
+      "description": "Sereel crée des portefeuilles pour les entreprises qui conservent des actifs numériques pour leurs clients, avec un signataire post-quantique à tester."
     },
     "hero": {
-      "label": "Conservation et signature post-quantique",
-      "heading": "Conservez davantage pour vos clients, et montrez-leur comment c'est protégé",
-      "body": "Sereel développe une technologie de conservation pour les institutions. Plusieurs personnes valident chaque transaction, et vous pouvez tester notre signataire matériel post-quantique. Vous restez le dépositaire et gardez le client.",
+      "heading": "Donnez à vos clients de bonnes raisons de vous confier plus d'actifs numériques",
+      "body": "Nous créons les portefeuilles et vous restez le dépositaire. Vous choisissez combien de personnes doivent approuver une transaction, et vous pouvez tester notre signataire post-quantique avec nous avant de vous engager.",
       "cta": "Demander un pilote"
     },
     "audience": {
-      "label": "Pour qui",
-      "heading": "Les entreprises qui conservent des actifs numériques pour d'autres",
-      "items": [
-        "Vous êtes une plateforme d'échange, un trust, une banque ou une plateforme patrimoniale",
-        "Vous avez votre propre agrément, ou travaillez avec un dépositaire agréé",
-        "Vous préférez acheter une technologie de conservation que la développer",
-        "Vous suivez les normes américaines du NIST, ou détenez des actifs sur Canton"
+      "heading": "Pour qui nous le faisons",
+      "paragraphs": [
+        "Ce travail s'adresse aux plateformes d'échange, aux trusts, aux banques et aux plateformes patrimoniales qui conservent des actifs numériques pour d'autres. Vous avez votre propre agrément ou vous travaillez avec un dépositaire agréé, et vous préférez acheter la technologie que la développer vous-même."
       ]
     },
     "problem": {
-      "label": "Le problème",
-      "heading": "Vos clés devront changer, et cela prend du temps",
+      "heading": "Pourquoi vos clés devront changer",
       "paragraphs": [
-        "Un ordinateur quantique assez puissant pourrait retrouver une clé privée et signer à votre place. Personne ne sait quand il existera. Mais changer les clés qui protègent les actifs de vos clients suppose de nouveaux appareils, de nouvelles validations et une date pour chaque réseau. Mieux vaut avoir un plan écrit avant qu'un client ne le demande.",
-        "Le 30 décembre 2026, le NIST, l'organisme de normalisation américain, a avancé son calendrier. Les clés à courbe elliptique courantes, dont P-256 et Ed25519, sont désormais déconseillées, puis interdites après le 31 décembre 2027 pour ceux qui suivent ses normes."
+        "Un ordinateur quantique assez puissant pourrait retrouver une clé privée et signer à votre place. Personne ne sait quand il existera. Mais changer les clés qui protègent les actifs de vos clients prend du temps : il faut de nouveaux appareils et de nouvelles approbations, et chaque réseau a son propre calendrier. Mieux vaut avoir écrit le plan avant qu'un client demande à le voir.",
+        "Le 30 décembre 2026, le NIST, l'organisme de normalisation américain, a avancé son calendrier. Il déconseille désormais les clés à courbe elliptique courantes comme P-256 et Ed25519, et n'autorisera plus de nouvelles signatures avec elles après le 31 décembre 2027. Cela vous concerne si vous suivez ses normes."
       ],
       "link": "Lire l'avis du NIST (en anglais)"
     },
     "get": {
-      "label": "Ce que vous obtenez",
-      "heading": "Des portefeuilles, un signataire et un plan écrit",
+      "heading": "Ce que nous vous apportons",
       "items": [
         {
-          "title": "Des portefeuilles à plusieurs approbateurs",
-          "body": "Vous décidez qui peut valider, et combien de personnes doivent être d'accord avant tout mouvement. Pour Bitcoin, les réseaux EVM, Solana, Stellar et IOTA."
+          "title": "Des portefeuilles à plusieurs approbations",
+          "body": "Vous dites qui peut approuver et combien de personnes doivent être d'accord avant tout mouvement. Nous créons ces portefeuilles pour Bitcoin, les réseaux EVM, Solana, Stellar et IOTA."
         },
         {
-          "title": "Le signataire Sereel",
-          "body": "Un appareil séparé qui garde la clé de signature et demande une empreinte digitale. C'est une première version fonctionnelle, proposée en pilote."
+          "title": "Le signataire, en pilote",
+          "body": "C'est un appareil séparé qui garde la clé de signature et demande une empreinte. Comme il s'agit d'une première version, nous le proposons en test et vous ne pouvez pas encore le commander."
         },
         {
-          "title": "Un plan pour vos clés",
-          "body": "Une liste écrite des clés que vous utilisez, de leurs réseaux, et de la date à laquelle chacune peut passer aux signatures post-quantiques."
+          "title": "Un plan écrit pour vos clés",
+          "body": "Nous dressons la liste de vos clés et de leurs réseaux, et notons quand chacune pourra passer aux signatures post-quantiques."
         }
       ]
     },
     "networks": {
-      "label": "Ce que chaque réseau accepte",
-      "heading": "Chaque réseau avance à son rythme",
-      "body": "Un appareil ne peut pas, à lui seul, rendre un actif post-quantique. Le réseau doit d'abord accepter la nouvelle signature. Voici où en étaient cinq réseaux au 1er janvier 2027.",
+      "heading": "Ce que chaque réseau accepte aujourd'hui",
+      "body": "Notre signataire ne peut pas rendre un actif post-quantique sans le réseau, qui doit d'abord accepter ce nouveau type de signature. Voici où en étaient cinq réseaux au 1er janvier 2027.",
       "columns": {
         "network": "Réseau",
         "status": "Signatures post-quantiques"
@@ -1183,11 +1018,11 @@
       "rows": [
         {
           "network": "Canton",
-          "status": "Accepte les signatures post-quantiques, sur option, depuis le 19 décembre 2026. Les portefeuilles existants doivent suivre au premier trimestre 2027."
+          "status": "Canton accepte les signatures post-quantiques, en option, depuis le 19 décembre 2026. Les portefeuilles existants doivent suivre au premier trimestre 2027."
         },
         {
           "network": "Stellar",
-          "status": "Les accepte dans les comptes à contrat intelligent. Les comptes classiques ne les ont pas encore."
+          "status": "Stellar les accepte dans les comptes à contrat intelligent. Les comptes classiques ne les ont pas encore."
         },
         {
           "network": "Solana",
@@ -1199,84 +1034,70 @@
         },
         {
           "network": "Bitcoin",
-          "status": "Ne les accepte pas."
+          "status": "Bitcoin ne les accepte pas."
         }
       ]
     },
     "steps": {
-      "label": "Comment ça marche",
-      "heading": "Le déroulement d'un pilote",
+      "heading": "Comment se passe un pilote",
       "items": [
-        {
-          "title": "Premier appel",
-          "body": "Vous nous dites ce que vous conservez, sur quels réseaux et qui valide aujourd'hui."
-        },
-        {
-          "title": "Revue des clés",
-          "body": "Nous dressons la liste de vos clés avec votre équipe et rédigeons le plan."
-        },
-        {
-          "title": "Pilote",
-          "body": "Vos approbateurs essaient les portefeuilles et le signataire avec des actifs de test."
-        },
-        {
-          "title": "Votre décision",
-          "body": "Vous voyez les résultats, puis choisissez d'aller plus loin ou non."
-        }
+        "Lors d'un premier appel, vous nous dites ce que vous conservez, sur quels réseaux, et qui approuve les transactions aujourd'hui.",
+        "Nous passons vos clés en revue avec votre équipe et rédigeons le plan.",
+        "Vos approbateurs essaient les portefeuilles et le signataire avec des actifs de test, sans toucher à l'argent de vos clients.",
+        "Nous regardons les résultats ensemble et vous décidez si vous voulez continuer."
       ]
     },
     "roles": {
-      "label": "Qui fait quoi",
-      "body": "Sereel fournit la technologie. Vous, ou le dépositaire agréé avec lequel vous travaillez, gardez la relation client et l'agrément."
+      "heading": "Qui fait quoi",
+      "body": "Nous fournissons la technologie et aidons votre équipe à l'utiliser. Vous, ou le dépositaire agréé avec lequel vous travaillez, gardez l'agrément et la relation avec le client."
     },
     "closing": {
-      "heading": "Commencez par un appel sur vos clés",
+      "heading": "Dites-nous quelles clés vous utilisez aujourd'hui",
       "cta": "Demander un pilote"
     }
   },
   "licensing": {
     "seo": {
-      "title": "Aide à la demande de licence VASP au Kenya",
-      "description": "Sereel aide les entreprises qui demandent une licence VASP au Kenya : une analyse d'écarts payante, puis la partie technique du dossier, avec vos avocats."
+      "title": "Aide à la demande de licence VASP",
+      "description": "Vous demandez une licence VASP au Kenya ? Nous dressons la liste de ce qui manque, puis rédigeons la partie technique du dossier avec vos avocats."
     },
     "hero": {
-      "label": "Solutions · Licence VASP au Kenya",
-      "heading": "Opérez, développez vos volumes et servez des clients institutionnels au Kenya",
-      "body": "Pour cela, une entreprise d'actifs virtuels a besoin d'une licence. Sereel vous aide à préparer votre demande. Nous repérons ce qui manque, puis préparons la partie technique avec vos avocats.",
+      "heading": "Préparez-vous à exercer avec une licence d'actifs virtuels au Kenya",
+      "body": "Il vous faut une licence avant de pouvoir vous y développer ou servir des clients institutionnels. Nous cherchons ce qui manque à votre demande, puis nous en rédigeons la partie technique avec vos avocats.",
       "cta": "Demander une analyse d'écarts"
     },
+    "nyansa": {
+      "heading": "Nyansa, notre ingénieur conformité",
+      "body": "Nyansa est un logiciel que nous développons pour les entreprises d'actifs virtuels qui doivent suivre les règles de différentes juridictions. Le Kenya vient en premier. L'Afrique du Sud, le Nigeria, le Ghana et le Rwanda sont en préparation.",
+      "link": "Voir le site Nyansa (en anglais)"
+    },
     "problem": {
-      "label": "Le problème",
-      "heading": "Vous savez qu'il vous faut la licence. Le plus dur, c'est le dossier.",
+      "heading": "Ce qui rend la demande difficile",
       "paragraphs": [
-        "La demande exige une description écrite de vos systèmes, contrôles et politiques, accompagnée d'un audit indépendant. Vos avocats peuvent rédiger la partie juridique. Le reste doit être écrit par quelqu'un qui connaît les systèmes."
+        "Vous devez décrire vos systèmes, vos contrôles et vos politiques par écrit, et les faire auditer de façon indépendante. Vos avocats peuvent rédiger la partie juridique. Le reste doit venir de quelqu'un qui connaît le fonctionnement des systèmes, et c'est cette partie que nous faisons."
       ]
     },
     "audience": {
-      "label": "Pour qui",
-      "heading": "Les entreprises qui demandent une licence VASP au Kenya",
-      "items": [
-        "Vous fournissez des services d'actifs virtuels au Kenya ou depuis le Kenya, ou prévoyez de le faire",
-        "Vous comptez demander une licence, ou avez déjà commencé",
-        "Un avocat suit la demande, ou vous allez en nommer un",
-        "Vous pouvez financer la préparation. La plupart des catégories de licence exigent aussi un capital libéré et un capital liquide minimums, dont le montant dépend de la catégorie"
+      "heading": "Qui nous pouvons aider",
+      "paragraphs": [
+        "Vous fournissez des services d'actifs virtuels au Kenya ou depuis le Kenya, ou vous prévoyez de le faire, et vous demandez la licence ou allez la demander. Un avocat suit votre dossier, ou vous allez en nommer un.",
+        "Il vous faut aussi les moyens de vous préparer. En plus de la préparation, la plupart des catégories de licence exigent un minimum de capital libéré et de capital liquide, dont le montant dépend de la catégorie."
       ]
     },
     "get": {
-      "label": "Ce que vous obtenez",
-      "heading": "Une liste d'écarts, un plan et la partie technique",
+      "heading": "Ce que nous vous remettons",
       "items": [
         {
-          "title": "Analyse d'écarts",
-          "body": "Elle vient en premier et elle est payante. C'est une liste écrite de ce qui sépare votre entreprise d'une demande de licence."
+          "title": "L'analyse d'écarts",
+          "body": "Elle vient en premier et se paie séparément. Nous vous remettons une liste écrite de ce qui sépare votre entreprise d'une demande de licence."
         },
         {
-          "title": "Un plan pour combler chaque écart",
-          "body": "Il dit ce qui doit changer, qui s'en charge et dans quel ordre."
+          "title": "Un plan pour combler les écarts",
+          "body": "Pour chaque écart, le plan dit ce qui doit changer, qui s'en charge et par quoi commencer."
         },
         {
           "title": "La partie technique de la demande",
-          "body": "Les documents sur vos systèmes et contrôles, préparés avec vos avocats pour concorder avec la partie juridique."
+          "body": "Nous rédigeons les documents sur vos systèmes et vos contrôles, et travaillons avec vos avocats pour qu'ils concordent avec la partie juridique."
         }
       ],
       "coversHeading": "Ce que couvre la partie technique",
@@ -1289,68 +1110,28 @@
         "Protection des données",
         "Conservation des documents"
       ],
-      "audit": "Votre demande exige aussi un audit indépendant des systèmes d'information, avec une évaluation des vulnérabilités et un test d'intrusion. Sereel ne les fournit pas."
+      "audit": "Votre demande exige aussi un audit indépendant des systèmes d'information, avec une évaluation des vulnérabilités et un test d'intrusion. Nous ne les fournissons pas : vous devrez les confier à quelqu'un d'autre."
     },
     "steps": {
-      "label": "Comment ça marche",
-      "heading": "Du premier échange à la demande",
+      "heading": "Comment nous travaillons avec vous",
       "items": [
-        {
-          "title": "Premier échange",
-          "body": "Vous nous dites ce que fait votre entreprise et où en est la demande."
-        },
-        {
-          "title": "Analyse d'écarts",
-          "body": "Nous examinons vos systèmes, contrôles et documents, puis vous remettons les écarts et le plan."
-        },
-        {
-          "title": "Combler les écarts",
-          "body": "Votre équipe fait les changements prévus."
-        },
-        {
-          "title": "Partie technique",
-          "body": "Nous rédigeons les documents techniques avec votre équipe et vos avocats."
-        },
-        {
-          "title": "Vous déposez la demande",
-          "body": "Votre entreprise la soumet. Le régulateur décide."
-        }
+        "Vous nous dites ce que fait votre entreprise et où en est la demande.",
+        "Nous examinons vos systèmes, vos contrôles et vos documents, puis nous vous remettons la liste des écarts et le plan.",
+        "Votre équipe fait les changements prévus dans le plan.",
+        "Nous rédigeons les documents techniques avec votre équipe et vos avocats.",
+        "Vous déposez la demande, et le régulateur décide."
       ]
     },
     "roles": {
-      "label": "Qui fait quoi",
-      "heading": "Ce que fait Sereel et ce que fait votre avocat",
-      "columns": [
-        {
-          "title": "Sereel",
-          "items": [
-            "Réalise l'analyse d'écarts",
-            "Rédige le plan",
-            "Prépare la partie technique de la demande",
-            "Travaille avec votre avocat pour que les deux parties concordent"
-          ]
-        },
-        {
-          "title": "Votre avocat",
-          "items": [
-            "Donne les conseils juridiques",
-            "Confirme la licence dont vous avez besoin",
-            "Prépare la partie juridique",
-            "Répond aux questions juridiques du régulateur"
-          ]
-        }
-      ],
-      "note": "Sereel ne donne pas de conseil juridique et ne peut pas promettre une licence. Votre entreprise réunit aussi son capital et organise son audit indépendant et son test d'intrusion."
-    },
-    "nyansa": {
-      "label": "Nyansa",
-      "heading": "L'ingénieur conformité de Sereel",
-      "body": "Nyansa est l'ingénieur conformité de Sereel pour différentes juridictions VASP. Le Kenya vient en premier. L'Afrique du Sud, le Nigeria, le Ghana et le Rwanda sont en préparation.",
-      "link": "Voir le site Nyansa (en anglais)"
+      "heading": "Ce que nous faisons et ce que fait votre avocat",
+      "paragraphs": [
+        "Nous réalisons l'analyse d'écarts, rédigeons le plan et préparons la partie technique de la demande. Nous travaillons aussi avec votre avocat pour que les deux parties concordent.",
+        "Votre avocat donne les conseils juridiques, confirme la licence dont vous avez besoin, prépare la partie juridique et répond aux questions juridiques du régulateur.",
+        "Nous ne donnons pas de conseil juridique et nous ne pouvons pas vous promettre une licence. Votre entreprise réunit elle-même son capital."
+      ]
     },
     "closing": {
-      "label": "Démarrer",
-      "heading": "Commencez par l'analyse d'écarts"
+      "heading": "Découvrez ce qui manque à votre demande"
     }
   }
 }

@@ -740,6 +740,7 @@ section.end { padding: 0 0 32px }
   letter-spacing: -0.04em;
   max-width: 18ch;
   position: relative;
+  color: #f7f8f4;
 }
 .end h2 .lit { color: var(--accent); text-shadow: 0 0 32px var(--glow) }
 .end .row {

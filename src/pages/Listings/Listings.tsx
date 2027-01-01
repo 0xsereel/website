@@ -4,15 +4,12 @@ import { SEO } from "../../components/SEO";
 import { useLang } from "../../i18n/LanguageProvider";
 import { ListingsAccessForm } from "../../components/Forms/ListingsAccessForm";
 
-const STEPS = [
-  { key: "request", icon: Mail },
-  { key: "review", icon: SearchCheck },
-  { key: "access", icon: KeyRound },
-] as const;
+const STEP_ICONS = [Mail, SearchCheck, KeyRound];
 
 export const Listings = () => {
   const { t } = useTranslation();
   const { localize } = useLang();
+  const steps = t("listings.steps", { returnObjects: true }) as string[];
 
   return (
     <main className="wrap inner-page">
@@ -23,23 +20,24 @@ export const Listings = () => {
         hreflangPath="/listings"
       />
       <section className="page-hero">
-        <div className="mono eyebrow lit">[ {t("listings.eyebrow")} ]</div>
         <h1>{t("listings.heading")}</h1>
         <p className="lede">{t("listings.lede")}</p>
       </section>
 
       <section className="section">
         <ol className="access-steps">
-          {STEPS.map(({ key, icon: Icon }, index) => (
-            <li key={key}>
-              <span className="access-step-icon">
-                <Icon size={20} strokeWidth={1.7} aria-hidden="true" />
-              </span>
-              <span className="mono">{String(index + 1).padStart(2, "0")}</span>
-              <strong>{t(`listings.steps.${key}.title`)}</strong>
-              <small>{t(`listings.steps.${key}.line`)}</small>
-            </li>
-          ))}
+          {steps.map((step, index) => {
+            const Icon = STEP_ICONS[index];
+            return (
+              <li key={step}>
+                <span className="access-step-icon">
+                  <Icon size={20} strokeWidth={1.7} aria-hidden="true" />
+                </span>
+                <span className="mono">{String(index + 1).padStart(2, "0")}</span>
+                <p>{step}</p>
+              </li>
+            );
+          })}
         </ol>
       </section>
 

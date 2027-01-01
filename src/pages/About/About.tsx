@@ -21,7 +21,6 @@ export const About = () => {
       />
       <section className="page-hero about-hero">
         <div>
-          <div className="mono eyebrow lit">[ {t("about.eyebrow")} ]</div>
           <h1>{t("about.hero.heading")}</h1>
           <p className="lede">{t("about.hero.lede")}</p>
         </div>
@@ -30,20 +29,16 @@ export const About = () => {
         </div>
       </section>
 
-      <Block id="mission" label={t("about.mission.eyebrow")} heading={t("about.mission.heading")}>
+      <Block id="mission" heading={t("about.mission.heading")}>
         <p>{t("about.mission.paragraph1")}</p>
         <p>{t("about.mission.paragraph2")}</p>
       </Block>
 
-      <Block id="credentials" label={t("about.credentials.eyebrow")} heading={t("about.credentials.heading")}>
+      <Block id="credentials" heading={t("about.credentials.heading")}>
         <Credentials />
       </Block>
 
-      <Block
-        id="footprint"
-        label={t("about.footprint.eyebrow")}
-        heading={`${t("about.footprint.headingStart")} ${t("about.footprint.headingHighlight")}`}
-      >
+      <Block id="footprint" heading={t("about.footprint.heading")}>
         <div className="locations three">
           {LOCATIONS.map((key) => (
             <div className="loc" key={key}>

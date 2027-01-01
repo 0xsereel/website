@@ -78,10 +78,7 @@ export const ContactContent = () => {
   return (
     <main className="wrap">
       <section className="page-hero contact-hero">
-        <div className="mono eyebrow lit">[ {t("contact.eyebrow")} ]</div>
-        <h1>
-          {t("contact.hero.headingStart")} <span className="lit">{t("contact.hero.headingHighlight")}</span>
-        </h1>
+        <h1>{t("contact.hero.heading")}</h1>
         <p className="lede">{t("contact.hero.lede")}</p>
       </section>
 

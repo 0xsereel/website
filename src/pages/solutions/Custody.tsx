@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { SEO, generateServiceSchema } from "../../components/SEO";
 import { useLang } from "../../i18n/LanguageProvider";
 import { SignerImage } from "../../components/Brand/SignerImage";
-import { Block, Closing, Entries, Lines, PageHero, Steps, type Entry } from "../../components/Page/PageBlocks";
+import { Block, Closing, Entries, PageHero, Paragraphs, Steps, type Entry } from "../../components/Page/PageBlocks";
 
 const NIST_NOTICE = "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition";
 
@@ -28,7 +28,6 @@ export const Custody = () => {
         ]}
       />
       <PageHero
-        label={t("custody.hero.label")}
         heading={t("custody.hero.heading")}
         body={t("custody.hero.body")}
         cta={t("custody.hero.cta")}
@@ -37,24 +36,22 @@ export const Custody = () => {
         <SignerImage eager />
       </PageHero>
 
-      <Block id="audience" label={t("custody.audience.label")} heading={t("custody.audience.heading")}>
-        <Lines items={list<string>("custody.audience.items")} />
+      <Block id="audience" heading={t("custody.audience.heading")}>
+        <Paragraphs items={list<string>("custody.audience.paragraphs")} />
       </Block>
 
-      <Block id="problem" label={t("custody.problem.label")} heading={t("custody.problem.heading")}>
-        {list<string>("custody.problem.paragraphs").map((text) => (
-          <p key={text}>{text}</p>
-        ))}
+      <Block id="problem" heading={t("custody.problem.heading")}>
+        <Paragraphs items={list<string>("custody.problem.paragraphs")} />
         <a className="text-link" href={NIST_NOTICE} target="_blank" rel="noopener noreferrer">
           {t("custody.problem.link")} <ArrowUpRight size={14} aria-hidden="true" />
         </a>
       </Block>
 
-      <Block id="get" label={t("custody.get.label")} heading={t("custody.get.heading")}>
+      <Block id="get" heading={t("custody.get.heading")}>
         <Entries items={list<Entry>("custody.get.items")} />
       </Block>
 
-      <Block id="networks" label={t("custody.networks.label")} heading={t("custody.networks.heading")}>
+      <Block id="networks" heading={t("custody.networks.heading")}>
         <p>{t("custody.networks.body")}</p>
         <table className="network-table" aria-labelledby="networks-heading">
           <thead className="sr-only">
@@ -74,11 +71,11 @@ export const Custody = () => {
         </table>
       </Block>
 
-      <Block id="steps" label={t("custody.steps.label")} heading={t("custody.steps.heading")}>
-        <Steps items={list<Entry>("custody.steps.items")} />
+      <Block id="steps" heading={t("custody.steps.heading")}>
+        <Steps items={list<string>("custody.steps.items")} />
       </Block>
 
-      <Block id="roles" heading={t("custody.roles.label")}>
+      <Block id="roles" heading={t("custody.roles.heading")}>
         <p>{t("custody.roles.body")}</p>
       </Block>
 

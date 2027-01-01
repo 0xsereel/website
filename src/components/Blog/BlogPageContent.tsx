@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { SEO } from "../SEO";
-import { generateBlogListingSchema } from "../../utils/seo";
+import { BLOG_DESCRIPTION, generateBlogListingSchema } from "../../utils/seo";
 import {
   blogEntries,
   getBlogPath,
@@ -14,21 +14,15 @@ export const BlogPageContent = () => {
   return (
     <main className="wrap">
       <SEO
-        title="Journal — Tokenized Capital Markets Research"
-        description="Regulatory analysis, infrastructure notes, and market perspective for institutional on-chain finance, from the Sereel research team."
+        title="Blog: articles on tokenised markets"
+        description={BLOG_DESCRIPTION}
         canonical="/blog"
         structuredData={generateBlogListingSchema(blogEntries)}
       />
 
       <section className="page-hero">
-        <div className="mono eyebrow lit">Journal</div>
-        <h1>
-          Research for tokenized capital markets.
-        </h1>
-        <p className="lede">
-          Regulatory analysis, infrastructure notes, and market perspective for
-          institutional on-chain finance.
-        </p>
+        <h1>What we are writing about</h1>
+        <p className="lede">We write about digital asset regulation and the technology we work with.</p>
       </section>
 
       <section className="section">

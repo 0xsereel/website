@@ -38,6 +38,9 @@ const FLY_END = 0.97;
 const SMOOTHING = { stiffness: 55, damping: 20, mass: 0.6, restDelta: 0.0005 };
 const EASE = { ease: easeInOut };
 
+/** The first screen is on hold, so its links keep the order they had. */
+const HERO_LINKS = [...SOLUTION_LINKS].reverse();
+
 const HeroCopy = () => {
   const { t } = useTranslation();
   const { localize } = useLang();
@@ -47,7 +50,7 @@ const HeroCopy = () => {
       <p className="hero-subhead">{t("home.hero.subhead")}</p>
       <nav aria-label={t("home.hero.buyers.label")}>
         <ul className="buyer-links">
-          {SOLUTION_LINKS.map((link) => (
+          {HERO_LINKS.map((link) => (
             <li key={link.key}>
               <Link to={localize(link.href)} onClick={link.key === "issuers" ? () => track("issuer_cta_click", { from: "hero" }) : undefined}>
                 {t(`home.hero.buyers.${link.key}`)}

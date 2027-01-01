@@ -62,7 +62,6 @@ body::before {
 .text-link:hover { text-decoration: underline; text-underline-offset: 4px }
 .text-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
 
-.story-eyebrow { display: inline-block; margin-bottom: 16px }
 
 /* ─── Logo story (animated, wide screens) ─── */
 .logo-story { position: relative; height: 940vh }
@@ -260,8 +259,7 @@ body::before {
   position: relative;
 }
 .access-steps li .mono { position: absolute; top: 14px; right: 16px }
-.access-steps strong { font-size: 17px; color: var(--ink); align-self: end }
-.access-steps small { grid-column: 2; color: var(--ink-2); font-size: 14px }
+.access-steps p { grid-column: 2; color: var(--ink-2); font-size: 15px; line-height: 1.5 }
 
 /* ─── Inner pages ─── */
 .page-mark { width: min(320px, 30vw); justify-self: end }
@@ -453,14 +451,13 @@ body::before {
 .rule-list li, .entry-list li, .step-list li { border-bottom: 1px solid var(--rule) }
 .rule-list li { padding: 12px 0; color: var(--ink-2); font-size: 16px; line-height: 1.5 }
 .entry-list li, .step-list li { padding: 20px 0 }
-.entry-list p, .step-list p { margin-top: 6px; font-size: 16px }
+.entry-list p { margin-top: 6px; font-size: 16px }
+.step-list p { font-size: 16px }
 .step-list { counter-reset: step }
 .step-list li { counter-increment: step; display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 12px }
-.step-list li::before { content: counter(step); grid-row: span 2; font-family: var(--mono); font-size: 18px; color: var(--accent) }
+.step-list li::before { content: counter(step); font-family: var(--mono); font-size: 18px; color: var(--accent) }
 .step-list p { grid-column: 2 }
 
-.role-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px }
-.role-columns h3 { margin-bottom: 12px }
 
 .network-table { width: 100%; border-collapse: collapse; border-top: 1px solid var(--rule-2) }
 .network-table th, .network-table td { text-align: left; vertical-align: top; padding: 14px 0; border-bottom: 1px solid var(--rule); font-size: 16px; line-height: 1.5 }
@@ -477,5 +474,6 @@ body::before {
 .closing-investors:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
 
 @media (max-width: 900px) {
-  .solution-hero.has-media, .block, .role-columns { grid-template-columns: 1fr }
+  .solution-hero.has-media, .block { grid-template-columns: 1fr }
 }
+.faq h2 { font: inherit; letter-spacing: inherit }
