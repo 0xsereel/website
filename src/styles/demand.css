@@ -265,7 +265,7 @@ body::before {
 .page-mark { width: min(320px, 30vw); justify-self: end }
 .about-hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: center }
 
-.credential-list { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px }
+.credential-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px }
 .credential { display: grid; gap: 8px; align-content: start; padding: 22px; border: 1px solid var(--rule-2); border-radius: 16px }
 .credential strong { font-size: 17px; color: var(--ink) }
 .credential span { color: var(--ink-2); font-size: 14.5px; line-height: 1.5 }
@@ -349,7 +349,7 @@ body::before {
 /* ─── Responsive ─── */
 @media (max-width: 1100px) {
   .vertical-panel { grid-template-columns: 1fr }
-  .credential-list, .state-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .state-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
 }
 
 @media (max-width: 900px) {

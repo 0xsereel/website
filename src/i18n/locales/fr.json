@@ -288,10 +288,6 @@
         "canton": {
           "title": "Validateur du Canton Network",
           "detail": "Nous exploitons un validateur sur le Canton Network."
-        },
-        "vacc": {
-          "title": "Virtual Assets Chamber",
-          "detail": "Nous siégeons à son comité des normes."
         }
       }
     },
